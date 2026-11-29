@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-27T07:21:18Z",
+  "updatedAt": "2026-11-29T07:08:41Z",
   "source": "github-api",
-  "repoCount": 145,
-  "itemCount": 157,
+  "repoCount": 146,
+  "itemCount": 158,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -774,6 +774,11 @@
       "stars": 714,
       "repo": "JimLiu/open-artifact",
       "fetchedAt": "2026-11-28T07:10:21Z"
+    },
+    "shrink-anything": {
+      "stars": 430,
+      "repo": "EL4CTEO/shrink-anything",
+      "fetchedAt": "2026-11-29T07:08:41Z"
     }
   },
   "byRepo": {
@@ -1533,6 +1538,11 @@
       "stars": 714,
       "slug": "open-artifact",
       "fetchedAt": "2026-11-28T07:10:21Z"
+    },
+    "EL4CTEO/shrink-anything": {
+      "stars": 430,
+      "slug": "shrink-anything",
+      "fetchedAt": "2026-11-29T07:08:41Z"
     }
   },
   "errors": [
