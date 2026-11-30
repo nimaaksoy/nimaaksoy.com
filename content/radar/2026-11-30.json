@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "slug": "songe",
+      "name": "Songe",
+      "url": "https://github.com/sous-labs/songe",
+      "image": "https://opengraph.githubassets.com/1/sous-labs/songe",
+      "homepage": "https://souslabs.ai/songe",
+      "tags": ["agents", "local-models", "lora", "training"],
+      "verdict": "worth-testing",
+      "hasApi": true,
+      "source": "github",
+      "take": {
+        "en": "A proxy in front of the local model you already run trains a small adapter while you are away, and keeps it only if your own chats say it is better.",
+        "fa": ""
+      },
+      "why": {
+        "en": "You correct the agent, and the next session makes the same mistake. A note in a file does not change the weights. This is the pass that runs when the machine is quiet, on the model you already pay electricity for.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "Songe is an Apache-2.0 proxy, alpha 0.1.0a15, with commits on November 30. It listens on 127.0.0.1:7613 between the agent and the model server. It records what happened. When the agent has been quiet, a Deep Dream turns lessons from those chats into practice scenes and trains a LoRA adapter. The raw transcript is not the training set. The adapter is served only if it wins more of your own moments than it loses. LM Studio, vLLM, llama.cpp, Ollama, and mlx-lm can load it beside the base model.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "You need Python 3.11 or newer. Install it with uv or pipx, then run songe init. It looks for LM Studio, vLLM, Ollama, llama.cpp, or mlx-lm, and can point opencode and pi at the proxy. Codex still needs a few lines in its config, because init does not set that up yet. A Quick Dream only adds preferences to the prompt. A Deep Dream trains. The check uses the original weights, with no adapter, and judges each answer alone. It refuses the candidate if answers drift past 0.05 nats per token, start looping, or the test set is still short of five held-out moments. songe undo goes back one version. Without a GPU or Apple Silicon it records and does not train. The path they have tested end to end is LM Studio on macOS and vLLM on Linux, with opencode and pi.",
+        "fa": ""
+      },
+      "different": {
+        "en": "TokenEconomizer cuts what a coding agent sends. The model stays the same. Claude-Mem keeps notes across sessions. The weights stay the same. This writes a LoRA on idle time and will not serve it unless your own moments prefer it. There is no GitHub release tag yet. A machine with no GPU never gets the trained copy.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "TokenEconomizer",
+          "url": "https://nimaaksoy.com/radar/tokeneconomizer"
+        },
+        {
+          "name": "Claude-Mem",
+          "url": "https://nimaaksoy.com/radar/claude-mem"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "A local model forgets the correction you typed yesterday. Songe sits in front of the model you already run, trains a small adapter while you are away, and keeps it only if your own chats say it is better. Apache-2.0. Alpha 0.1.0a15. No GPU means it only records.\n\nhttps://nimaaksoy.com/radar/songe",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If your agent runs on a model on your own machine, the corrections still die in the chat. Songe is the night job for that. It learns a LoRA from the lessons, not from the raw transcript, and it will not swap the model in unless the new version wins on moments you already reacted to. Alpha. You bring the GPU or the Mac.\n\nhttps://nimaaksoy.com/radar/songe",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
