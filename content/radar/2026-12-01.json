@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "slug": "bex",
+      "name": "bex",
+      "url": "https://github.com/bex-co/bex",
+      "image": "https://opengraph.githubassets.com/1/bex-co/bex",
+      "homepage": "https://bex.co",
+      "tags": ["agents", "deploy", "paas", "mcp"],
+      "verdict": "worth-testing",
+      "hasApi": true,
+      "hasMcp": true,
+      "source": "github",
+      "take": {
+        "en": "A self-hosted Render-style platform your coding agent can deploy to, using the same controls you get in the dashboard.",
+        "fa": ""
+      },
+      "why": {
+        "en": "The agent can write the app. It still cannot ship it unless you paste a cloud token or click through Render yourself. This is the open control plane for that last step, on machines you own.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "bex is an Apache-2.0 PaaS. The repo opened in April 2024, and the latest CLI release is v0.9.0 from November 21. It is a public alpha. The README says it is not ready for production workloads, and that APIs can still change. A dashboard, REST, GraphQL, an MCP server, a CLI, and Kubernetes objects all talk to one Go core. You declare a service in a Render-style render.yaml. The operator builds it, routes it, and reports status back.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "A local start needs Docker, Go 1.25 or newer, kubectl, kind, and clusterctl. scripts/mock-cluster.sh brings up a kind management cluster. You run the operator from source and apply an example App. An agent connects at /mcp. Claude Code can install the bex plugin and sign in with OAuth 2.1, then deploy from the repo plus the manifest. Cursor still needs an API key in the header. Hetzner is the production-shaped machine provider in the repo. The first bootstrap can take several minutes.",
+        "fa": ""
+      },
+      "different": {
+        "en": "AWS Emulator gives you local AWS endpoints so tests do not spend money. ax runs an agent task on a Kubernetes cluster. This is the place the app itself gets a URL, a database, and a rollback, and the agent is allowed to do that too. It is not a finished Render clone. The parity ledger is the list of gaps. A mistyped plan or a missing backing service fails closed instead of guessing.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "AWS Emulator",
+          "url": "https://nimaaksoy.com/radar/aws-emulator"
+        },
+        {
+          "name": "AX",
+          "url": "https://nimaaksoy.com/radar/ax"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "Your agent can write the app and still cannot ship it. bex is the open Render-style platform for that step, on machines you own. The agent uses the same controls as the dashboard. Apache-2.0. Public alpha. CLI v0.9.0. Not for production yet.\n\nhttps://nimaaksoy.com/radar/bex",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If the agent keeps handing you a repo and stopping there, bex is the self-hosted place it can deploy to. Same controls in the dashboard, the CLI, and MCP. Apache-2.0, public alpha, CLI v0.9.0. The README says it is not ready for production.\n\nhttps://nimaaksoy.com/radar/bex",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
