@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-30T07:09:08.000Z",
+  "updatedAt": "2026-12-01T07:10:13.000Z",
   "source": "github-api",
-  "repoCount": 150,
-  "itemCount": 162,
+  "repoCount": 151,
+  "itemCount": 163,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -784,6 +784,11 @@
       "stars": 1131,
       "repo": "sous-labs/songe",
       "fetchedAt": "2026-11-30T07:09:08.000Z"
+    },
+    "bex": {
+      "stars": 1546,
+      "repo": "bex-co/bex",
+      "fetchedAt": "2026-12-01T07:10:13.000Z"
     }
   },
   "byRepo": {
@@ -1556,6 +1561,14 @@
       ],
       "stars": 1131,
       "fetchedAt": "2026-11-30T07:09:08.000Z"
+    },
+    "bex-co/bex": {
+      "stars": 1546,
+      "fullName": "bex-co/bex",
+      "slugs": [
+        "bex"
+      ],
+      "fetchedAt": "2026-12-01T07:10:13.000Z"
     }
   },
   "errors": [
@@ -1710,5 +1723,5 @@
       "reset": "1785697432"
     }
   ],
-  "generatedAt": "2026-11-30T07:09:08.000Z"
+  "generatedAt": "2026-12-01T07:10:13.000Z"
 }
