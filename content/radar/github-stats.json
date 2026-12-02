@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-01T07:10:13.000Z",
+  "updatedAt": "2026-12-02T07:07:31Z",
   "source": "github-api",
-  "repoCount": 151,
-  "itemCount": 163,
+  "repoCount": 152,
+  "itemCount": 164,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -789,6 +789,11 @@
       "stars": 1546,
       "repo": "bex-co/bex",
       "fetchedAt": "2026-12-01T07:10:13.000Z"
+    },
+    "keypaste": {
+      "stars": 861,
+      "repo": "notinferred/keypaste",
+      "fetchedAt": "2026-12-02T07:07:31Z"
     }
   },
   "byRepo": {
@@ -1569,6 +1574,14 @@
         "bex"
       ],
       "fetchedAt": "2026-12-01T07:10:13.000Z"
+    },
+    "notinferred/keypaste": {
+      "stars": 861,
+      "fullName": "notinferred/keypaste",
+      "slugs": [
+        "keypaste"
+      ],
+      "fetchedAt": "2026-12-02T07:07:31Z"
     }
   },
   "errors": [
