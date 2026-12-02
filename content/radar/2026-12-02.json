@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "slug": "keypaste",
+      "name": "keypaste",
+      "url": "https://github.com/notinferred/keypaste",
+      "image": "https://opengraph.githubassets.com/1/notinferred/keypaste",
+      "homepage": "https://keypaste.com",
+      "tags": ["agents", "secrets", "mcp", "local-first"],
+      "verdict": "worth-testing",
+      "hasMcp": true,
+      "source": "github",
+      "take": {
+        "en": "A KeePass file on your machine answers the coding agent one secret at a time, and only after you allow it.",
+        "fa": ""
+      },
+      "why": {
+        "en": "The agent still needs the Stripe key to deploy. Pasting it into the chat puts it in the transcript. A .env file sits on disk for the next tool to read. This keeps the value in a file KeePassXC can open, and the agent has to ask for that one field.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "keypaste is an AGPL-3.0 secrets manager. The vault is a standard KeePass KDBX file, and it needs no account. Version 1.0.0 was tagged on December 1. The install guide points the CLI and the MCP bridge at dl.keypaste.com. The same tag is meant to ship a desktop app for macOS, Windows, and Linux. Their release table says that build was advertised after a CI install check. The manual checklist on real machines is still listed as not run. The bridge holds no vault and never sees the master password.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "keypaste init creates the file. keypaste setup connects Claude Code and Codex, and prints the config for Cursor and Claude Desktop. The agent asks for one field of one item and gives a reason. You deny it, allow it once, or always allow that field for that labelled agent. keypaste run hands a project's values to one command and writes no file. A shell hook can load them when you enter the folder, after one yes in that terminal. A protected stage such as prod never loads that way. The hook stops exporting those names just before claude, codex, cursor-agent, or aider starts.",
+        "fa": ""
+      },
+      "different": {
+        "en": "Bitwarden's Agent Access is a protocol so an agent can use one saved login without seeing the whole vault. This is the vault, plus the prompt. The name on the request is whatever the tool's config says. Nothing checks that the process is really Claude Code. Once you allow a value, it goes to that tool and its model provider, and a later lock cannot pull it back. Share links on keypaste.com need a free account. The vault does not.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "Agent Access",
+          "url": "https://nimaaksoy.com/radar/agent-access"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "The agent still needs the Stripe key. Pasting it into chat puts it in the transcript. keypaste keeps secrets in a KeePass file on your machine, and the agent has to ask for one field. You allow it or you don't. AGPL-3.0. v1.0.0 tagged December 1. The desktop checklist on real machines is still open.\n\nhttps://nimaaksoy.com/radar/keypaste",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If the coding agent keeps asking you to paste an API key, keypaste is the local KeePass file that makes it ask instead. One field, one yes, and a log of both answers. The vault needs no account. v1.0.0 was tagged December 1. Their notes still say the desktop app was only checked on CI runners.\n\nhttps://nimaaksoy.com/radar/keypaste",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
