@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "slug": "forma",
+      "name": "Forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "image": "https://opengraph.githubassets.com/1/wrong-nebula/forma",
+      "tags": ["agents", "3d", "cad", "mcp"],
+      "verdict": "worth-testing",
+      "hasMcp": true,
+      "hasApi": true,
+      "source": "github",
+      "take": {
+        "en": "A 1.7 MB Rust program lets the coding agent cut a watertight 3D part, instead of driving headless Blender.",
+        "fa": ""
+      },
+      "why": {
+        "en": "The agent can write the app. It still cannot make a flange without a 953 MB Blender install and a Python script that breaks on a bad index. This is the small kernel for that job.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "Forma is a GPL-3.0-or-later polyhedral modeling engine. The repo opened on December 2, and v0.4.2 was tagged on December 3, the release that switched the license. The native binary is about 1.7 MB. An npm package, forma-3d, runs the WASM build with no Rust install. It is not Blender. There is no viewport, no Cycles, no sculpting, and no animation timeline.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "The agent writes a short pipe, like a box, then a bevel, then a cut. forma eval --strict runs it and rolls the change back if the mesh is not manifold. The reply is one short line: watertight or not, volume, bounding box, and genus. Four MCP tools cover eval, inspect, checkpoint, and export. Export writes glTF, STL, 3MF, a faceted STEP solid, a four-view PNG, or a dimensioned SVG. npx forma-3d does the same without a local build.",
+        "fa": ""
+      },
+      "different": {
+        "en": "text-to-cad is a skill pack that still needs a CAD tool under it. img2threejs turns one photo into procedural Three.js. This is the kernel the agent calls, and it talks in a pipe instead of bpy. The speed and pass-rate table in the README is the author's own run against Blender 5.3, not an outside lab. STEP has no analytic cylinders. Link this into a closed product and GPL-3.0-or-later applies.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "text-to-cad",
+          "url": "https://nimaaksoy.com/radar/text-to-cad"
+        },
+        {
+          "name": "img2threejs",
+          "url": "https://nimaaksoy.com/radar/img2threejs"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "Your agent still opens headless Blender just to cut a part. Forma is a 1.7 MB Rust kernel for that. A short pipe, a watertight mesh, glTF or a faceted STEP. No viewport, no Cycles. GPL-3.0-or-later. v0.4.2 tagged December 3.\n\nhttps://nimaaksoy.com/radar/forma",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If the coding agent keeps opening Blender just to cut a hole in a box, Forma is the small engine for that. About 1.7 MB, four MCP tools, and a pipe instead of bpy. The repo opened December 2. v0.4.2 switched the license to GPL-3.0-or-later. Their own table says it beats headless Blender 5.3 on tokens and pass rate. It does not replace the Blender you sculpt in.\n\nhttps://nimaaksoy.com/radar/forma",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
