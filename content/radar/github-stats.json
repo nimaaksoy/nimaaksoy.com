@@ -794,6 +794,11 @@
       "stars": 861,
       "repo": "notinferred/keypaste",
       "fetchedAt": "2026-12-02T07:07:31Z"
+    },
+    "forma": {
+      "stars": 1918,
+      "repo": "wrong-nebula/forma",
+      "fetchedAt": "2026-12-03T07:06:26Z"
     }
   },
   "byRepo": {
@@ -1582,6 +1587,14 @@
         "keypaste"
       ],
       "fetchedAt": "2026-12-02T07:07:31Z"
+    },
+    "wrong-nebula/forma": {
+      "stars": 1918,
+      "fullName": "wrong-nebula/forma",
+      "slugs": [
+        "forma"
+      ],
+      "fetchedAt": "2026-12-03T07:06:26Z"
     }
   },
   "errors": [
