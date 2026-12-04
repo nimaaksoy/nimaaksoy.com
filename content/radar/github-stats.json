@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-02T07:07:31Z",
+  "updatedAt": "2026-12-04T07:11:35Z",
   "source": "github-api",
-  "repoCount": 152,
-  "itemCount": 164,
+  "repoCount": 154,
+  "itemCount": 166,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -799,6 +799,11 @@
       "stars": 1918,
       "repo": "wrong-nebula/forma",
       "fetchedAt": "2026-12-03T07:06:26Z"
+    },
+    "freehand": {
+      "stars": 1334,
+      "repo": "microsoft/FreeHand",
+      "fetchedAt": "2026-12-04T07:11:35Z"
     }
   },
   "byRepo": {
@@ -1595,6 +1600,14 @@
         "forma"
       ],
       "fetchedAt": "2026-12-03T07:06:26Z"
+    },
+    "microsoft/FreeHand": {
+      "stars": 1334,
+      "fullName": "microsoft/FreeHand",
+      "slugs": [
+        "freehand"
+      ],
+      "fetchedAt": "2026-12-04T07:11:35Z"
     }
   },
   "errors": [
