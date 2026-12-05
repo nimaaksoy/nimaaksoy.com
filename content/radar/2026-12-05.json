@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "slug": "truss",
+      "name": "Truss",
+      "url": "https://github.com/finiteloop/truss",
+      "image": "https://opengraph.githubassets.com/1/finiteloop/truss",
+      "tags": ["agents", "language", "verification"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "take": {
+        "en": "Bret Taylor open-sourced a language where the agent writes a proof with the code, and the next program only checks that proof.",
+        "fa": ""
+      },
+      "why": {
+        "en": "The agent can write the function. It still cannot show you the function does only what you asked. Truss makes that proof a file you can replay, instead of a comment in the chat.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "Truss is an Apache-2.0 language in the finiteloop/truss repo. The repo opened on November 30. A contract names what a function returns, which memory it may touch, and that it stops. The implementation sits next to a proof file. The compiler is written in Truss. You install it from source on an ARM64 Mac, ARM64 Linux, or x86-64 Linux. There is no GitHub release binary. Taylor calls the whole thing a prototype.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "From a checkout, tools/install-truss.sh builds a Rust bootstrap, replays the compiler proofs, and compares two self-hosted builds before it puts truss on your path. You write the contract, write the provider, and run truss proof update. That writes package.proof. truss check reads it. truss build emits a native binary for the host. A later package binds that provider and validates the shipped proof instead of proving the body again.",
+        "fa": ""
+      },
+      "different": {
+        "en": "Rust stops some memory bugs at compile time. It does not prove the rule you actually care about, and a coding agent still writes it the way a person would. Freehand barely instructs the model and lets it use bash. Truss is the language the model is meant to target, and the extra tokens go into a proof the next build can replay. The repo includes contract examples for sort, SHA-256, HTTP header framing, ZIP extraction, and JSON escapes. Those proofs are the author's, not an outside audit.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "Freehand",
+          "url": "https://nimaaksoy.com/radar/freehand"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "Bret Taylor put a programming language on GitHub for code the agent writes. Each package ships a contract and a proof. The next build checks the proof instead of re-proving the body. He calls it a prototype. Apache-2.0. Source install only.\n\nhttps://nimaaksoy.com/radar/truss",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If your coding agent writes the function and you still have to trust the chat, Truss is the other bet. Bret Taylor's prototype language asks the agent to ship a proof with the implementation. Later programs validate that file. Apache-2.0. You build it from source on Mac or Linux. There is no release binary yet.\n\nhttps://nimaaksoy.com/radar/truss",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
