@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-04T07:11:35Z",
+  "updatedAt": "2026-12-05T07:10:38Z",
   "source": "github-api",
-  "repoCount": 154,
-  "itemCount": 166,
+  "repoCount": 155,
+  "itemCount": 167,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -804,6 +804,11 @@
       "stars": 1334,
       "repo": "microsoft/FreeHand",
       "fetchedAt": "2026-12-04T07:11:35Z"
+    },
+    "truss": {
+      "stars": 827,
+      "repo": "finiteloop/truss",
+      "fetchedAt": "2026-12-05T07:10:38Z"
     }
   },
   "byRepo": {
@@ -1608,6 +1613,14 @@
         "freehand"
       ],
       "fetchedAt": "2026-12-04T07:11:35Z"
+    },
+    "finiteloop/truss": {
+      "stars": 827,
+      "fullName": "finiteloop/truss",
+      "slugs": [
+        "truss"
+      ],
+      "fetchedAt": "2026-12-05T07:10:38Z"
     }
   },
   "errors": [
