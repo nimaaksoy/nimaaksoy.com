@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-05T07:10:38Z",
+  "updatedAt": "2026-12-06T07:17:30Z",
   "source": "github-api",
-  "repoCount": 155,
-  "itemCount": 167,
+  "repoCount": 156,
+  "itemCount": 168,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -809,6 +809,11 @@
       "stars": 827,
       "repo": "finiteloop/truss",
       "fetchedAt": "2026-12-05T07:10:38Z"
+    },
+    "tui-sdk": {
+      "stars": 394,
+      "repo": "vercel-labs/tui",
+      "fetchedAt": "2026-12-06T07:17:30Z"
     }
   },
   "byRepo": {
@@ -1621,6 +1626,14 @@
         "truss"
       ],
       "fetchedAt": "2026-12-05T07:10:38Z"
+    },
+    "vercel-labs/tui": {
+      "stars": 394,
+      "fullName": "vercel-labs/tui",
+      "slugs": [
+        "tui-sdk"
+      ],
+      "fetchedAt": "2026-12-06T07:17:30Z"
     }
   },
   "errors": [
