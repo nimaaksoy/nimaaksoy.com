@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "slug": "tui-sdk",
+      "name": "tui",
+      "url": "https://github.com/vercel-labs/tui",
+      "image": "https://opengraph.githubassets.com/1/vercel-labs/tui",
+      "homepage": "https://tui-sdk.dev",
+      "tags": ["terminal", "agents", "typescript"],
+      "verdict": "worth-testing",
+      "hasMcp": true,
+      "source": "github",
+      "take": {
+        "en": "Vercel Labs open-sourced a TypeScript terminal UI that compiles to a native binary, and an agent drives the components instead of guessing pixels.",
+        "fa": ""
+      },
+      "why": {
+        "en": "The agent can already type into a shell. It still cannot tell a list row from a secret field. This gives it the component list, and the same file still runs on Node while you are building.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "tui is an Apache-2.0 library in the vercel-labs/tui repo. The repo opened on December 5, and 0.2.1 landed on npm the same day. A view function draws the whole screen from your state. tui handles keys, paste, the mouse, Unicode widths, and screen diffing. Node.js 24 runs the file as-is. scriptc compiles that same file to one executable, and a native build needs clang and a linker. The package has no runtime dependencies. The maintainers mark the API experimental and say it will change before 1.0. The npm name tui also has a 1.0.0 from 2015 that is not this library. The latest tag currently points at 0.2.1.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "Install tui at 0.2.1, write a view, and run it with node. scriptc build writes the binary. tui/agent is an MCP server with two tools. snapshot lists each component, its state, its actions, and the screen as text. act runs steps on a ref or a label: focus, press, type, or one of the component's own actions, and it stops at the first step that fails. createTestApp does the same with no terminal attached, so a test presses keys and reads the screen back. A field marked secret comes back as [redacted]. One marked hidden is left off the list.",
+        "fa": ""
+      },
+      "different": {
+        "en": "A raw terminal only gives the agent a grid of characters. tui gives it refs, state, and actions, and a secret value stays inside the app. Their own bench says the native binary starts in about 2 ms, is about 2.2 MB stripped, and uses about 4 MB of memory, against about 93 MB for the same app on Node. You still develop on Node 24, and this is not a drop-in React terminal kit.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "Agent Desktop",
+          "url": "https://nimaaksoy.com/radar/agent-desktop"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "Vercel Labs put a terminal UI library on GitHub yesterday. You write it in TypeScript. Node 24 runs it, or scriptc compiles the same file to a small native binary. An agent lists the components and presses them. Experimental, Apache-2.0, version 0.2.1.\n\nhttps://nimaaksoy.com/radar/tui-sdk",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If your coding agent keeps typing into a terminal and hoping it hit the right row, tui is the other path. Vercel Labs shipped it on December 5. A view function draws the screen, Node 24 runs it, and scriptc can compile that file to one native binary. The agent gets two MCP tools: snapshot for the component list, and act for focus, press, and type. Secret fields come back redacted. Apache-2.0. The API will change before 1.0. Install tui at 0.2.1, not the unrelated 1.0.0 from 2015.\n\nhttps://nimaaksoy.com/radar/tui-sdk",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
