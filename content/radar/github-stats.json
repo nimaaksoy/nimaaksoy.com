@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T07:17:30Z",
+  "updatedAt": "2026-12-07T07:08:05Z",
   "source": "github-api",
-  "repoCount": 156,
-  "itemCount": 168,
+  "repoCount": 157,
+  "itemCount": 169,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -814,6 +814,11 @@
       "stars": 394,
       "repo": "vercel-labs/tui",
       "fetchedAt": "2026-12-06T07:17:30Z"
+    },
+    "mcpfs": {
+      "stars": 2683,
+      "repo": "openai/mcpfs",
+      "fetchedAt": "2026-12-07T07:08:05Z"
     }
   },
   "byRepo": {
@@ -1634,6 +1639,14 @@
         "tui-sdk"
       ],
       "fetchedAt": "2026-12-06T07:17:30Z"
+    },
+    "openai/mcpfs": {
+      "stars": 2683,
+      "fullName": "openai/mcpfs",
+      "slugs": [
+        "mcpfs"
+      ],
+      "fetchedAt": "2026-12-07T07:08:05Z"
     }
   },
   "errors": [
