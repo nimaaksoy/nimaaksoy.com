@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "slug": "mcpfs",
+      "name": "mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "image": "https://opengraph.githubassets.com/1/openai/mcpfs",
+      "tags": ["mcp", "filesystem", "agents"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "take": {
+        "en": "OpenAI open-sourced a Linux mount that turns MCP servers into files and shell commands, so the agent does not need an MCP client.",
+        "fa": ""
+      },
+      "why": {
+        "en": "The agent already knows ls, cat, and bash. It still needs a special client for every MCP server. This puts those servers on a path the agent can already open, including inside a guest VM.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "mcpfs is an Apache-2.0 Rust demo in the openai/mcpfs repo. The only commit is the initial public release on December 1, and there is no GitHub release. It builds three binaries on Linux. mcpfs-fusefs mounts one or more servers on the host. mcpfs-virtiofs serves the same view into a Linux guest over vhost-user virtio-fs. The guest helper is also named mcpfs. OpenAI says it is not production ready, and that you should only mount servers you trust. Mounting reads the whole catalog before you open a file.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "Build with cargo on Linux, then mount a URL such as https://developers.openai.com/mcp onto a folder. Resources show up as files. Skills show up as folders with SKILL.md. Each tool is a Bash script. Run it with named flags or a JSON object, and the result comes back on stdout. A local search command looks through names and descriptions without another MCP request. Bearer tokens come from an environment variable, and they should only go over https. Remount to refresh names. Prompts, sampling, and interactive login have no file mapping.",
+        "fa": ""
+      },
+      "different": {
+        "en": "A normal MCP client speaks JSON tool calls. mcpfs lets the same agent use the Unix tools it already has. The folder is read-only, but a tool can still change something on the server, and a call that times out after five seconds may already have done that. Discovery stops at 262,144 nodes or a shared 64 MiB catalog. eve stores tools as files inside its own agent framework. This mounts servers you already run.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "eve",
+          "url": "https://nimaaksoy.com/radar/eve"
+        },
+        {
+          "name": "Chrome DevTools MCP",
+          "url": "https://nimaaksoy.com/radar/chrome-devtools-mcp"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "OpenAI put mcpfs on GitHub on December 1. It mounts MCP servers as a read-only folder. Tools become shell scripts. Resources become files. The agent uses ls and bash instead of an MCP client. Apache-2.0. Linux only. They call it a demo, not production.\n\nhttps://nimaaksoy.com/radar/mcpfs",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If your coding agent already knows the shell but still needs a special client for every MCP server, mcpfs is the other path. OpenAI open-sourced it on December 1. Mount a server and its tools become Bash scripts, its resources become files, and its skills become folders. There is also a virtio-fs backend for a Linux guest. Apache-2.0. One commit, no release, Linux only, and they say it is a demo. Only mount servers you trust.\n\nhttps://nimaaksoy.com/radar/mcpfs",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
