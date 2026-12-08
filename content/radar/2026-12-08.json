@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "slug": "mflashkv",
+      "name": "MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "image": "https://opengraph.githubassets.com/1/MiniMax-AI/MFlashKV",
+      "tags": ["inference", "kv-cache", "storage"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "take": {
+        "en": "MiniMax open-sourced a way for the GPU to read KV blocks off an NVMe SSD, so a long agent run does not have to keep the whole history on the card.",
+        "fa": ""
+      },
+      "why": {
+        "en": "A multi-turn agent keeps every tool call in that cache. HBM fills up. Host RAM is the usual next shelf, and it still costs far more than flash. This is the open piece of a design that times the model so the SSD read can happen while the GPU is already busy.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "MFlashKV is an MIT C++ library. The repo opened on December 5, and there is no GitHub release. The code you clone is the transport. A CUDA warp on Hopper or newer, or an Ascend 950 core, issues 4 KiB reads and writes to one NVMe queue. A Linux module takes that controller for itself. The paper in the same repo describes the rest: a small lookahead that names the next KV blocks, and a cache planner, tried on their MiniMax-M4 model. That serving stack is not what the Makefile builds.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "On NVIDIA you need Linux x86-64, a Hopper or newer GPU, a RoCEv2 card that DOCA GPUNetIO supports, and the CUDA toolkit. On Huawei you need Ascend 950 and CANN. You unbind the SSD from the normal driver, load mflashkv_target, and the examples read or write one 4 KiB block on namespace 1. A write hits the raw disk. It can overwrite a partition table, and rebinding the driver will not undo that. Use a drive you can wipe. Stopping the module and rebinding the driver gives Linux the disk back, as long as you did not overwrite the metadata.",
+        "fa": ""
+      },
+      "different": {
+        "en": "Colibri streams model experts from disk so a huge model fits on a small machine. This does not run a model. It moves the KV history. The paper says the full system kept MiniMax-M4 accuracy, reached HBM-level throughput with the cache on SSDs, and beat Janus by 1.5 to 1.8 times on output throughput, with 48 to 52 percent lower latency per token. Those figures are the authors' own runs. You cannot replay them from this repository alone.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "Colibri",
+          "url": "https://nimaaksoy.com/radar/colibri"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "MiniMax put MFlashKV on GitHub on December 5. The GPU reads 4 KiB KV blocks off an NVMe SSD instead of holding the whole agent history in HBM. MIT. The repo is the transport, not the serving stack. Their paper says the full system matched HBM speed on MiniMax-M4. Those numbers are theirs. The kernel module takes over the drive.\n\nhttps://nimaaksoy.com/radar/mflashkv",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If your agent runs long enough that the KV cache no longer fits on the GPU, MiniMax just open-sourced the storage half of their answer. MFlashKV lets a Hopper GPU or an Ascend 950 core read and write 4 KiB blocks on an NVMe SSD without a CPU in the middle. The paper says the full design served MiniMax-M4 from SSD at HBM-level speed and beat Janus on throughput. Those numbers are the authors'. The repo is MIT, has no release, and the kernel module takes exclusive control of the drive. Do not point it at a disk you need.\n\nhttps://nimaaksoy.com/radar/mflashkv",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
