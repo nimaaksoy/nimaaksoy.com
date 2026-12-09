@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T07:11:11Z",
+  "updatedAt": "2026-12-09T07:07:52Z",
   "source": "github-api",
-  "repoCount": 158,
-  "itemCount": 170,
+  "repoCount": 159,
+  "itemCount": 171,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -824,6 +824,11 @@
       "stars": 1940,
       "repo": "MiniMax-AI/MFlashKV",
       "fetchedAt": "2026-12-08T07:11:11Z"
+    },
+    "anneal": {
+      "stars": 1287,
+      "repo": "google/anneal",
+      "fetchedAt": "2026-12-09T07:07:52Z"
     }
   },
   "byRepo": {
@@ -1660,6 +1665,14 @@
       ],
       "stars": 1940,
       "fetchedAt": "2026-12-08T07:11:11Z"
+    },
+    "google/anneal": {
+      "stars": 1287,
+      "fullName": "google/anneal",
+      "slugs": [
+        "anneal"
+      ],
+      "fetchedAt": "2026-12-09T07:07:52Z"
     }
   },
   "errors": [
@@ -1814,5 +1827,5 @@
       "reset": "1785697432"
     }
   ],
-  "generatedAt": "2026-12-08T07:11:11Z"
+  "generatedAt": "2026-12-09T07:07:52Z"
 }
