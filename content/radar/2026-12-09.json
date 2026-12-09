@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "slug": "anneal",
+      "name": "Anneal",
+      "url": "https://github.com/google/anneal",
+      "image": "https://opengraph.githubassets.com/1/google/anneal",
+      "homepage": "https://anneal.rs",
+      "tags": ["rust", "verification", "lean"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "take": {
+        "en": "Google open-sourced a checker that reads the Rust your compiler already built, and asks Lean 4 whether that code matches a spec you wrote.",
+        "fa": ""
+      },
+      "why": {
+        "en": "A coding agent can ship unsafe Rust that still type-checks. rustc will not catch the illegal values. This turns those extra rules into a receipt you can read, instead of a claim left in the chat.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "Anneal is a formal verifier in the google/anneal repo. The repo opened on November 24. You may use it under Apache-2.0, MIT, or BSD-2-Clause. The latest tag is anneal-v0.2.0-alpha.16, published December 4, and it is still a prerelease. Specs live in Lean files next to the crate. Inline Rust spec syntax is still on the roadmap. Google says this alpha is a useful oracle for bugs, and not yet a trustworthy oracle for correctness.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "On x86-64 Linux with glibc, install cargo-anneal at a published alpha version, run cargo anneal setup, then cargo anneal verify. It captures rustc's mid-level IR for one selected function, or for one library or binary crate that has no required dependencies. Lean checks the proof you supplied against that capture and the spec, then prints a receipt. The slice it will actually check today is Profile v1: pointer-free scalar Rust, with no returning calls. rustc itself still runs outside the Lean sandbox.",
+        "fa": ""
+      },
+      "different": {
+        "en": "Truss is a new language. The agent writes the proof beside the code, and the next program only checks that file. Anneal does not ask you to rewrite the program. It tries to verify the Rust you already have, and it keeps proof search separate from the Lean kernel that accepts or rejects the proof. Pointers are out. A crate with normal dependencies is out. The trusted core has not had an independent audit, so a green receipt is not a production security guarantee.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "Truss",
+          "url": "https://nimaaksoy.com/radar/truss"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "Google open-sourced Anneal on November 24. It sends a small slice of your Rust through Lean 4 and prints a receipt. The December 4 tag is still alpha, and it only covers pointer-free code on x86-64 Linux.\n\nhttps://nimaaksoy.com/radar/anneal",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If an agent is writing unsafe Rust, rustc still cannot say the illegal values are illegal. Google open-sourced Anneal so you can attach a Lean spec and get a receipt instead of a chat claim. The December 4 prerelease only checks pointer-free scalar code on x86-64 Linux, and the authors say not to treat a pass as a security guarantee.\n\nhttps://nimaaksoy.com/radar/anneal",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
