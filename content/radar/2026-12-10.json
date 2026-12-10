@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "slug": "projections",
+      "name": "Projections",
+      "url": "https://github.com/githubnext/projections",
+      "image": "https://opengraph.githubassets.com/1/githubnext/projections",
+      "homepage": "https://gh.io/projections",
+      "tags": ["code-review", "agents", "architecture"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "take": {
+        "en": "GitHub Next open-sourced a CLI that draws how a pull request changes a schema, an API, or a deploy graph, so the review is the shape of the system, not every new line.",
+        "fa": ""
+      },
+      "why": {
+        "en": "A coding agent can land a diff that still type-checks and still breaks the shape of the system. The service split, the table move, and the job that no longer waits are easy to miss in a long patch. This pulls that structure out of the repo and shows what the change did to it.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "Projections is an MIT prototype in the githubnext/projections repo. The repo opened on November 14. The latest release is v0.4.0, published December 9. One signed binary, also named projections, runs on macOS, Linux, and Windows. It does not need Node unless your own extractor does. The authors call it pre-1.0: features are incomplete, and breaking changes are basically guaranteed.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "You need Git and the GitHub CLI, signed in, plus a repo with some history. From the repo root, projections explore names the built-in pictures that fit your files, such as a Prisma or Rails schema, a public API, workspace dependencies, or the GitHub Actions job graph. projections explore --sweep tries those pictures on recent pull requests and marks which ones change only when the structure changes. projections adopt writes the ones you keep into .github/projections/. projections show draws one revision. projections compare draws the change between two. An extractor that runs your toolchain stays skipped until you pass --trust. In v0.4.0, projections enforce --sarif can send rule breaks to GitHub code scanning.",
+        "fa": ""
+      },
+      "different": {
+        "en": "meat turns a git diff into a shorter reading diff. Open Code Review still comments on lines. Projections does not summarize the patch. An extractor builds a JSON model of one part of the system, a comparator says what changed between two models, and a renderer draws that picture. The picture is only as true as the extractor. A built-in that executes repository code can do more than read text, which is why those stay off until you trust them. The docs also say some later uses, including a full planning workflow, are still exploring.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "meat",
+          "url": "https://nimaaksoy.com/radar/meat"
+        },
+        {
+          "name": "Open Code Review",
+          "url": "https://nimaaksoy.com/radar/open-code-review"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "GitHub Next put Projections on GitHub on November 14. v0.4.0 landed December 9. It draws how a pull request changes a schema, an API, or a deploy graph, instead of asking you to read every new line. MIT. One signed binary. They still call it a pre-1.0 prototype.\n\nhttps://nimaaksoy.com/radar/projections",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If agents are writing more code than anyone can read, the line diff is a weak review. GitHub Next open-sourced Projections on November 14, and v0.4.0 shipped December 9. It extracts a model of one part of the system, compares two revisions, and draws what changed: a schema, a public API, a dependency graph, a CI job graph. MIT, one signed binary for macOS, Linux, and Windows. They say it is still pre-1.0, and a pass is only as good as the extractor you trusted.\n\nhttps://nimaaksoy.com/radar/projections",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
