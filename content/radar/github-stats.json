@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:07:52Z",
+  "updatedAt": "2026-12-10T07:07:53Z",
   "source": "github-api",
   "repoCount": 159,
   "itemCount": 171,
@@ -829,6 +829,11 @@
       "stars": 1287,
       "repo": "google/anneal",
       "fetchedAt": "2026-12-09T07:07:52Z"
+    },
+    "projections": {
+      "stars": 511,
+      "repo": "githubnext/projections",
+      "fetchedAt": "2026-12-10T07:07:53Z"
     }
   },
   "byRepo": {
@@ -1673,6 +1678,14 @@
         "anneal"
       ],
       "fetchedAt": "2026-12-09T07:07:52Z"
+    },
+    "githubnext/projections": {
+      "stars": 511,
+      "fullName": "githubnext/projections",
+      "slugs": [
+        "projections"
+      ],
+      "fetchedAt": "2026-12-10T07:07:53Z"
     }
   },
   "errors": [
@@ -1827,5 +1840,5 @@
       "reset": "1785697432"
     }
   ],
-  "generatedAt": "2026-12-09T07:07:52Z"
+  "generatedAt": "2026-12-10T07:07:53Z"
 }
