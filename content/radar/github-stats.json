@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T07:07:53Z",
+  "updatedAt": "2026-12-11T07:10:05Z",
   "source": "github-api",
-  "repoCount": 159,
-  "itemCount": 171,
+  "repoCount": 161,
+  "itemCount": 173,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -834,6 +834,11 @@
       "stars": 511,
       "repo": "githubnext/projections",
       "fetchedAt": "2026-12-10T07:07:53Z"
+    },
+    "tear": {
+      "stars": 1046,
+      "repo": "anomalyco/tear",
+      "fetchedAt": "2026-12-11T07:10:05Z"
     }
   },
   "byRepo": {
@@ -1686,6 +1691,14 @@
         "projections"
       ],
       "fetchedAt": "2026-12-10T07:07:53Z"
+    },
+    "anomalyco/tear": {
+      "stars": 1046,
+      "fullName": "anomalyco/tear",
+      "slugs": [
+        "tear"
+      ],
+      "fetchedAt": "2026-12-11T07:10:05Z"
     }
   },
   "errors": [
