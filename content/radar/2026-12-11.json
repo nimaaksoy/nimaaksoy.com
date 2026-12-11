@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "slug": "tear",
+      "name": "Tear",
+      "url": "https://github.com/anomalyco/tear",
+      "image": "https://opengraph.githubassets.com/1/anomalyco/tear",
+      "tags": ["testing", "agents", "concurrency"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "take": {
+        "en": "Anomaly open-sourced a tester that drives your real app through thousands of action orders, then hands you the short replay when a race fails.",
+        "fa": ""
+      },
+      "why": {
+        "en": "A coding agent can ship a handler that type-checks and still double-books when two requests overlap. A normal test picks one order. This searches many orders, including ones that run at the same time, and shrinks a failure to the shortest sequence that still breaks.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "Tear is an MIT toolkit in the anomalyco/tear repo. Anomaly is the company behind SST. The repo went public on December 10, and the tag v0.3.1 shipped the same evening. There is no product site yet. The book still sits in the GitHub tree. Tests are written in TypeScript, Rust, or Swift, and they share one engine. A coding agent can load the included skill and write the first test.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "Install @anomaly/tear, then run npx tear init shop to scaffold a test that already contains a planted bug. npx tear test shop/shop.tear.ts --plant-bug drives that code through action orders and prints a shrunk failure plus a tpbt1_ token. --replay runs that token again on another machine. tear view steps through a recording of each action and reply. Exit 0 means the invariants held on the orders it tried. Exit 2 means the run stopped early or was inconclusive. It stands in only for outside services, such as an LLM or a payment API.",
+        "fa": ""
+      },
+      "different": {
+        "en": "Anneal sends a small slice of existing Rust to Lean and prints a receipt. Tear does not check a proof. It opens the app you already run, chooses the schedule, and checks the invariants you wrote. A green result is not a guarantee that every interleaving is safe. The public repo is one day old, and the user book is not hosted yet.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "Anneal",
+          "url": "https://nimaaksoy.com/radar/anneal"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "Anomaly, the company behind SST, put Tear on GitHub on December 10. v0.3.1 landed the same day. It drives your real app through many action orders, shrinks a race to a replay token, and does not treat a pass as a proof. MIT. The book is still only in the repo.\n\nhttps://nimaaksoy.com/radar/tear",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If an agent is writing the concurrent path, one happy-path test will miss the double booking. Anomaly open-sourced Tear on December 10, tag v0.3.1. You name the actions, it drives the real app through many orders, and a failure comes back as a replay token you can run again. TypeScript, Rust, and Swift share one engine. A pass only covers the paths it tried. MIT, and the docs are not on a site yet.\n\nhttps://nimaaksoy.com/radar/tear",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
