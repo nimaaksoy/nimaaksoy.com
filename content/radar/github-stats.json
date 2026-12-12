@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T07:10:05Z",
+  "updatedAt": "2026-12-12T07:07:33Z",
   "source": "github-api",
-  "repoCount": 161,
-  "itemCount": 173,
+  "repoCount": 162,
+  "itemCount": 174,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -839,6 +839,11 @@
       "stars": 1046,
       "repo": "anomalyco/tear",
       "fetchedAt": "2026-12-11T07:10:05Z"
+    },
+    "idroid": {
+      "stars": 8687,
+      "repo": "tiann/iDroid",
+      "fetchedAt": "2026-12-12T07:07:33Z"
     }
   },
   "byRepo": {
@@ -1699,6 +1704,14 @@
         "tear"
       ],
       "fetchedAt": "2026-12-11T07:10:05Z"
+    },
+    "tiann/iDroid": {
+      "stars": 8687,
+      "fullName": "tiann/iDroid",
+      "slugs": [
+        "idroid"
+      ],
+      "fetchedAt": "2026-12-12T07:07:33Z"
     }
   },
   "errors": [
