@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "slug": "idroid",
+      "name": "iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "image": "https://opengraph.githubassets.com/1/tiann/iDroid",
+      "homepage": "https://idroid.run/",
+      "tags": ["ios", "android", "mobile"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "hasDemo": true,
+      "take": {
+        "en": "weishu open-sourced an Android app that boots unmodified iOS on the phone's own CPU, with a stand-in kernel instead of a virtual machine.",
+        "fa": ""
+      },
+      "why": {
+        "en": "If you ship for iOS, the usual path is a Mac or a slow emulator. This puts the Home Screen on an Android phone you already have, and it will install an unencrypted build you share into the app. App Store downloads stay encrypted and will not run, so a boot is a look at the system, not a TestFlight replacement.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "iDroid is the GPL-3.0 project in tiann/iDroid. weishu, who also wrote KernelSU, opened the repo on December 9. The latest release is v0.5, published December 11. The site is idroid.run. The repo holds no Apple firmware. Setup pulls iOS 27.2.1 for iPhone 14 from Apple, about 11 GB, and the README says following Apple's license is your job. The authors still call it a work in progress.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "Install the latest iDroid APK and run the first-run checks. The phone needs arm64 with LSE atomics, Linux 5.13 or later, 8 GB of RAM, and 50 GB free. The app downloads the firmware, prepares it in about two minutes, then boots. Later boots take under a minute, and there is no lock screen. Every iOS system call is trapped with seccomp and answered by ikernel, a small C++ program that stands in for XNU. Each iOS process is a normal Linux process inside the app sandbox. On supported GPUs, Metal is translated to Vulkan. You can also start the published arm64 image with docker and open 127.0.0.1:8080. Share an unencrypted .ipa if you want it on the Home Screen.",
+        "fa": ""
+      },
+      "different": {
+        "en": "A Mac simulator still needs Apple hardware, and a hypervisor still pretends to be the whole machine. iDroid does neither. It only replaces the kernel, and the iOS code runs on the phone's CPU. Wi-Fi can show as off inside iOS even when Safari loads a page. GPU support is uneven. A green boot does not mean every app works.",
+        "fa": ""
+      },
+      "share": {
+        "x": {
+          "en": "weishu, the KernelSU author, put iDroid on GitHub on December 9. v0.5 landed December 11. It boots unmodified iOS inside a normal Android app, and a small program answers the system calls instead of a virtual machine. GPL-3.0. The firmware comes from Apple, App Store apps will not run, and they still call it a work in progress.\n\nhttps://nimaaksoy.com/radar/idroid",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If your only phone is Android, looking at iOS usually means borrowing a Mac. weishu open-sourced iDroid on December 9, and v0.5 shipped December 11. The app downloads iOS 27.2.1 from Apple, then runs that userspace on the phone's own CPU. ikernel answers the system calls. You can install an unencrypted build. App Store downloads stay encrypted and will not run. GPL-3.0, still a work in progress, and the license compliance is on you.\n\nhttps://nimaaksoy.com/radar/idroid",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
