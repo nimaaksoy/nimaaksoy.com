@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "slug": "ace-music-flash",
+      "name": "ACE Music Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "image": "https://opengraph.githubassets.com/1/ACE-Music/ACE-Music-V1-Flash",
+      "homepage": "https://acemusic.ai/acemusic-v1-flash/",
+      "tags": ["music", "local", "agents"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "hasDemo": true,
+      "hasApi": true,
+      "take": {
+        "en": "ACE Music open-sourced a local model that writes a whole song on your machine and starts playing it before the file is finished.",
+        "fa": ""
+      },
+      "why": {
+        "en": "A product that needs a song usually waits on a hosted API, then pays per clip. This keeps the model next to the agent you already run, with a command, a local page, and an HTTP service. The weights are not Apache. A service whose main job is generating music still needs a written license from TimeDomain, and revenue over $500,000 starts a 90-day clock.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "ACE Music Flash is the local edition of ACE Music v1. TimeDomain, Inc. licenses the weights. The repo ACE-Music/ACE-Music-V1-Flash opened on December 11, and v0.1.1 shipped December 12. The code is Apache-2.0. The language model is Qwen3.5 2B with its middle eight layers run twice per token. A draft model proposes several tokens at once, and a 2B diffusion transformer plus a decoder turn them into 48 kHz stereo, up to 10 minutes, sung or instrumental. The hosted ACE Music v1, not this Flash build, is the model Artificial Analysis ranked first for vocals on December 3.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "Install the desktop app, or the one-line script, and the first launch downloads about 13 GB of models. acemusic run takes a description, and an optional lyrics file, and writes a FLAC. A background service also opens a page at 127.0.0.1:23765 that plays each window as it arrives. You can ask for an ABC score first, cover a song you supply, or keep the opening and rewrite the rest. An agent can load the bundled skill and call the same commands. Apple silicon uses MLX. Other GPUs use vLLM, a captured graph, or one stage at a time on an 8 GB card. The macOS app is not signed yet, so Gatekeeper blocks it until you clear the quarantine flag.",
+        "fa": ""
+      },
+      "different": {
+        "en": "The voice tools already on radar clone or clean speech. This writes a song, in 30 languages or with no singer. Colibri streams model experts so a chat model fits on a small machine. Flash streams the song, so you hear it while the rest is still being written. The authors say first audio is 4.4 seconds on an RTX 5090 and 10.7 seconds on an M5 Max, and that a 3 minute 40 second song finished in 55 seconds. Those times are theirs. A strong bench score is not a license to resell generation.",
+        "fa": ""
+      },
+      "share": {
+        "x": {
+          "en": "ACE Music put Flash on GitHub on December 11. v0.1.1 landed December 12. It writes a whole song on your machine and starts playing it before the file is done. The code is Apache-2.0. The weights are not. A product whose main job is generating music still needs TimeDomain's written license.\n\nhttps://nimaaksoy.com/radar/ace-music-flash",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If a product needs a song, the usual path is a hosted API and a wait. ACE Music open-sourced Flash on December 11, and v0.1.1 shipped December 12. A 2B looped model writes the song, a decoder streams 48 kHz audio, and the same program is a desktop app, a local page, and an HTTP service. Code is Apache-2.0. Weights are a community license from TimeDomain: a music-generation service needs a separate written license, and revenue over $500,000 starts a 90-day clock. Their speed numbers are theirs. The macOS app is not signed yet.\n\nhttps://nimaaksoy.com/radar/ace-music-flash",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
