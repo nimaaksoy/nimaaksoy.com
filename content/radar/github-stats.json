@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-13T07:12:26Z",
+  "updatedAt": "2026-12-14T07:09:40Z",
   "source": "github-api",
-  "repoCount": 162,
-  "itemCount": 174,
+  "repoCount": 164,
+  "itemCount": 176,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -849,6 +849,11 @@
       "stars": 1458,
       "repo": "ACE-Music/ACE-Music-V1-Flash",
       "fetchedAt": "2026-12-13T07:12:26Z"
+    },
+    "rscode": {
+      "stars": 5731,
+      "repo": "rokartur/rscode",
+      "fetchedAt": "2026-12-14T07:09:40Z"
     }
   },
   "byRepo": {
@@ -1725,6 +1730,14 @@
       ],
       "stars": 1458,
       "fetchedAt": "2026-12-13T07:12:26Z"
+    },
+    "rokartur/rscode": {
+      "stars": 5731,
+      "fullName": "rokartur/rscode",
+      "slugs": [
+        "rscode"
+      ],
+      "fetchedAt": "2026-12-14T07:09:40Z"
     }
   },
   "errors": [
