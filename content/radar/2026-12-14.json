@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "slug": "rscode",
+      "name": "RSCode",
+      "url": "https://github.com/rokartur/rscode",
+      "image": "https://opengraph.githubassets.com/1/rokartur/rscode",
+      "homepage": "https://rscode.app",
+      "tags": ["editor", "rust"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "take": {
+        "en": "Artur Rok open-sourced a native Rust port of VS Code that still runs the same extensions, and the first stable Windows build shipped December 13.",
+        "fa": ""
+      },
+      "why": {
+        "en": "If an agent is writing the code, you still read the diff in an editor. Electron VS Code is what most extensions expect, and it sits heavy on the machine. This keeps that extension host and drops the Electron shell.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "RSCode is the Apache-2.0 port in rokartur/rscode, by Artur Rok. The repo opened on November 25. v1.150.0.1 shipped December 13, the first release under this name. It used to be called VSRustium. The workbench, editor, and services are Rust on GPUI. Extensions run in VS Code's own extension host, on Bun, and install from Open VSX. The repo is not a fork. The build checks out Microsoft's VS Code 1.150.0 tag and does not edit it. Rok's session log says agents wrote the port across 1,997 sessions, about $10,434 at OpenRouter list prices. Not affiliated with Microsoft.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "Grab the December 13 release for your machine. The macOS zip is signed and notarized, and the app updates itself. Windows is a user setup or a zip. It is unsigned, so SmartScreen warns on the first run, and the setup adds rscode to PATH. Linux is an AppImage or a tar archive, and it needs WebKitGTK, GTK 3, and OpenSSL 3. The December 13 notes say Linux webviews now run under Wayland. The README still calls that build a preview. nix run github:rokartur/rscode starts it on Linux. Extensions come from Open VSX, or from a VSIX you already have.",
+        "fa": ""
+      },
+      "different": {
+        "en": "Zed is already a fast native editor. It does not run VS Code extensions. This one does, and the keybindings are meant to match. The README speed table is Rok's own run on one Mac Studio on December 11, with AI features turned off in the apps he compared. He counts 442 covered parts as matching his upstream checks, and 156 parts left out on purpose, including AI features, Microsoft services, telemetry, and remote tunnels. A green ledger is not a promise that the extension you rely on will load. About half the UI strings are still English when you switch language.",
+        "fa": ""
+      },
+      "share": {
+        "x": {
+          "en": "Artur Rok put RSCode on GitHub on November 25. v1.150.0.1 landed December 13, the first build under this name. It is VS Code 1.150.0 rebuilt in Rust, and the same extensions still run on Bun. Apache-2.0. AI features, Microsoft services, and remote tunnels are left out. The speed numbers are his.\n\nhttps://nimaaksoy.com/radar/rscode",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If the agent writes the code, you still read it in an editor. Artur Rok open-sourced RSCode on November 25, and v1.150.0.1 shipped December 13. The workbench is Rust on GPUI. Extensions run in VS Code's own host, on Bun, from Open VSX. Apache-2.0, not a Microsoft fork, and not affiliated with them. macOS is signed. Windows is unsigned. Linux is still called a preview in the README. His own log says agents wrote the port for about $10,434. The memory numbers are from one Mac Studio, and AI features are left out on purpose.\n\nhttps://nimaaksoy.com/radar/rscode",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
