@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "slug": "grad",
+      "name": "Grad",
+      "url": "https://github.com/Gradiated/grad",
+      "image": "https://opengraph.githubassets.com/1/Gradiated/grad",
+      "homepage": "https://www.gradiated.com",
+      "tags": ["training", "models"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "hasApi": true,
+      "take": {
+        "en": "Gradiated open-sourced a stack that trains a small model on traces you already have, so a repeated call does not have to hit a frontier API.",
+        "fa": ""
+      },
+      "why": {
+        "en": "A router, a safety check, or a yes-no on every request gets expensive when a big model answers each one. Training the stand-in on your own traces is the job. The short path still signs into their cloud and spends credits. Until 1.0, a minor release can break the CLI.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "Grad is the MIT project in Gradiated/grad. Joshua Snyder is the CTO and wrote most of the commits. James Hawkins, a PostHog cofounder, is building it with him. The repo opened on November 26, and v0.4.2 shipped December 14. It is in beta. The recipes you can run today are a model router, a decision model, and supervised LoRA fine-tuning. DPO, a managed GRPO recipe, distillation, and embeddings are marked coming soon. Imports accept JSONL, Parquet, a Hugging Face set, or traces from Langfuse, LangSmith, Braintrust, and PostHog.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "Install with brew install gradiated/tap/grad, or cargo install --locked grad-cli@0.4.2. grad login uses their cloud. grad local up starts Docker instead: the API, a CPU trainer, an eval worker, Postgres, SeaweedFS for S3, and Valkey. With no GPU, point the run at test/tiny-qwen3. The trainer warns that a real model on CPU will be slow. A CUDA pane is optional and needs the NVIDIA Container Toolkit. grad train --plan prints the setup and a cost estimate before a run. Afterward you can deploy on their cloud, or download the LoRA and serve it with vLLM or SGLang. SDKs cover Python, TypeScript, Go, and Rust. A Helm chart runs the same code on your Postgres, S3, and Redis.",
+        "fa": ""
+      },
+      "different": {
+        "en": "OmniRoute sends a request to a model you already pay for. Grad tries to train the small model that could answer that request next time. The Show HN post says the repo does not clean your traces yet, and it does not ship a full eval suite. The line about being 100 to 1000 times cheaper than Astra or Fable is in their README, not an outside bench. Their cloud pools GPUs and charges for training time by the token. Self-hosting keeps the prompts and weights in your network, and you bring the GPUs.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "OmniRoute",
+          "url": "https://nimaaksoy.com/radar/omniroute"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "Joshua Snyder and James Hawkins put Grad on GitHub on November 26. v0.4.2 landed December 14. A router or a yes-no check can be a small model you train on your own traces, instead of a frontier call every time. MIT, still beta. The recipes that run today are a router, a decision model, and supervised fine-tuning. The cheap-versus-frontier line in the README is theirs.\n\nhttps://nimaaksoy.com/radar/grad",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If a product asks a big model the same kind of question all day, the bill is the product. Joshua Snyder and James Hawkins open-sourced Grad on November 26, and v0.4.2 shipped December 14. You import traces from Langfuse, LangSmith, Braintrust, PostHog, or a JSONL file, then train a router, a decision model, or a LoRA. MIT, and still beta. grad login uses their cloud credits. grad local up runs the stack in Docker, and a real model on CPU is slow. The Show HN post says it does not clean your traces yet. Download the weights and serve them yourself, or let their cloud serve a decision model.\n\nhttps://nimaaksoy.com/radar/grad",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
