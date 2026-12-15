@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-14T07:09:40Z",
+  "updatedAt": "2026-12-15T07:10:18Z",
   "source": "github-api",
-  "repoCount": 164,
-  "itemCount": 176,
+  "repoCount": 165,
+  "itemCount": 177,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -854,6 +854,11 @@
       "stars": 5731,
       "repo": "rokartur/rscode",
       "fetchedAt": "2026-12-14T07:09:40Z"
+    },
+    "grad": {
+      "stars": 692,
+      "repo": "Gradiated/grad",
+      "fetchedAt": "2026-12-15T07:10:18Z"
     }
   },
   "byRepo": {
@@ -1738,6 +1743,14 @@
         "rscode"
       ],
       "fetchedAt": "2026-12-14T07:09:40Z"
+    },
+    "Gradiated/grad": {
+      "stars": 692,
+      "fullName": "Gradiated/grad",
+      "slugs": [
+        "grad"
+      ],
+      "fetchedAt": "2026-12-15T07:10:18Z"
     }
   },
   "errors": [
