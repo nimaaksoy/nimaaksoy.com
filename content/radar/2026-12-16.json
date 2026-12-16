@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "slug": "freefall",
+      "name": "Freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "image": "https://opengraph.githubassets.com/1/walidboulanouar/freefall",
+      "homepage": "https://freefall.run",
+      "tags": ["agents", "desktop"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "hasDemo": true,
+      "hasMcp": true,
+      "take": {
+        "en": "Walid Boulanouar open-sourced a Mac agent that watches the screen and clicks while you talk, and it is not locked to OpenAI's model.",
+        "fa": ""
+      },
+      "why": {
+        "en": "OpenAI shipped Skydive on December 14 inside the ChatGPT app for Mac. It is on Pro and Business Premium, and it only uses OpenAI's model. This does the same job with the model you already pay for, or one running on your own machine. The Mac app is not signed with an Apple Developer ID yet. Windows and Linux builds are previews. Live mode, the always-on voice session, is still marked preview, and the README says the OpenAI Realtime path has not been run against the live API.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "Freefall is the MIT project in walidboulanouar/freefall. The repo opened on December 15, and v0.2.0 shipped that night. A menu-bar app on macOS 14 captures the screen with ScreenCaptureKit and only sends frames that changed. You hold Control-Space to talk. A planner writes one command per line, and a line can run while the next one is still being written. A smaller decision model answers the short questions: is this speech for me, is the step done, is the action risky. Providers include OpenAI, Anthropic, Gemini, OpenRouter, DeepSeek, Ollama, LM Studio, or the ChatGPT plan already signed in through the Codex CLI.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "Download the DMG, or run the one-line installer, which checks the release SHA-256 before it clears the quarantine flag. The first open needs Privacy and Security, then Open Anyway, because there is no Developer ID yet. Onboarding asks for Screen Recording, Accessibility, and the microphone, stores the key in the login Keychain, and runs a dry run that clicks nothing. Background mode is the default: it acts inside the target app and leaves your pointer alone. Guide mode only draws. Drive mode moves the real mouse, and you have to allow it. Esc twice stops everything. It asks before a send, a delete, a payment, or a password. freefall mcp lets Claude Code or Codex start a task through the same gate. A Windows MSI and a Linux AppImage shipped with v0.2.0. The README says both still need more testing on real machines.",
+        "fa": ""
+      },
+      "different": {
+        "en": "LCU took Codex computer use out of the ChatGPT app. Agent Desktop reads the operating system's accessibility tree and does not guess pixels. This one is the open version of the Skydive shape: voice plus a changing screen, and the model is yours to pick. The latency line in the README, 736 ms versus 2,619 ms, is one screenshot, not an outside bench. A green run on their FixtureApp is not a promise it will click the right button in Mail. Password field values are never read. Your screen still goes to whichever provider you pick, unless the model is local.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "LCU",
+          "url": "https://nimaaksoy.com/radar/lcu"
+        },
+        {
+          "name": "Agent Desktop",
+          "url": "https://nimaaksoy.com/radar/agent-desktop"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "Walid Boulanouar put Freefall on GitHub on December 15. v0.2.0 landed the same night. You talk, it watches the Mac screen and clicks, and the model can be OpenAI, Anthropic, Gemini, or one on your own machine. MIT. The app is not signed yet. OpenAI shipped Skydive on December 14, and that one stays inside ChatGPT Pro.\n\nhttps://nimaaksoy.com/radar/freefall",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "OpenAI put Skydive in the ChatGPT Mac app on December 14. It is Pro or Business Premium, and it only uses OpenAI's model. Walid Boulanouar open-sourced Freefall the next day, and v0.2.0 shipped that night. You hold Control-Space, it watches the screen, and it clicks with whatever model you already pay for, including one on your own machine. MIT. The Mac app is not signed yet, so the first open needs Open Anyway. Windows and Linux are preview builds. It asks before a send, a delete, a payment, or a password. The speed line in the README is one run, not an outside bench.\n\nhttps://nimaaksoy.com/radar/freefall",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
