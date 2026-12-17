@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T07:08:47Z",
+  "updatedAt": "2026-12-17T07:11:02.000Z",
   "source": "github-api",
-  "repoCount": 166,
-  "itemCount": 178,
+  "repoCount": 167,
+  "itemCount": 179,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -864,6 +864,11 @@
       "stars": 10461,
       "repo": "walidboulanouar/freefall",
       "fetchedAt": "2026-12-16T07:08:47Z"
+    },
+    "caramel-2": {
+      "stars": 511,
+      "repo": "naklecha/caramel-2",
+      "fetchedAt": "2026-12-17T07:11:02.000Z"
     }
   },
   "byRepo": {
@@ -1764,6 +1769,14 @@
         "freefall"
       ],
       "fetchedAt": "2026-12-16T07:08:47Z"
+    },
+    "naklecha/caramel-2": {
+      "stars": 511,
+      "fullName": "naklecha/caramel-2",
+      "slugs": [
+        "caramel-2"
+      ],
+      "fetchedAt": "2026-12-17T07:11:02.000Z"
     }
   },
   "errors": [
@@ -1918,5 +1931,5 @@
       "reset": "1785697432"
     }
   ],
-  "generatedAt": "2026-12-16T07:08:47Z"
+  "generatedAt": "2026-12-17T07:11:02.000Z"
 }
