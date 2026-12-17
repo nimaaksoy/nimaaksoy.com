@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "slug": "caramel-2",
+      "name": "Caramel-2",
+      "url": "https://github.com/naklecha/caramel-2",
+      "image": "https://opengraph.githubassets.com/1/naklecha/caramel-2",
+      "homepage": "https://cloudy.so/caramel",
+      "tags": ["voice", "local"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "hasDemo": true,
+      "take": {
+        "en": "Nishant Aklecha open-sourced a 1.1B voice model that speaks on a MacBook, and it can laugh, hesitate, and stutter.",
+        "fa": ""
+      },
+      "why": {
+        "en": "A product that needs a spoken line usually waits on a hosted voice API, or clones a voice it may not have the rights to. This is two fixed English voices, offline, and the license allows commercial use if you keep their notice. It only speaks English. Long replies and phone numbers are where it slips. They have not compared it with other voice models. The line about sounding the most human is theirs.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "Caramel-2 is the Apache-2.0 model in naklecha/caramel-2, from Cloudy Softwares. Nishant Aklecha opened the repo and the Hugging Face weights on December 16. It is 1.1 billion parameters, distilled from OpenBMB's VoxCPM2, which is also Apache-2.0. Two voices sit in one model, caramel-2-female and caramel-2-male. You can ask for normal, thinking, happy, excited, serious, or shout. Write a pause, a hesitation, or a stutter in the text. Laughs and breaths show up when the line calls for them. There is no tag for those, and there is no voice clone.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "On a Mac with Apple Silicon, clone the repo, make a Python 3.12 environment, and download about 2.4 GB of weights. The script writes a 48 kHz WAV. By default it makes four takes and keeps the cleanest. One flag makes a single take. A stream call plays 48 kHz mono while the rest is still being written. A local page at 127.0.0.1:7860 lets you type a line, pick a voice and a tone, and hear it with no network after the download. On an M3 Pro the README says the first streamed sound arrives in about 0.2 seconds, and one take of a 14-word line took 3.5 seconds. Those times are after the model has loaded, and they are his. The test used up to 5.3 GB of memory. He has only measured Macs.",
+        "fa": ""
+      },
+      "different": {
+        "en": "Voicebox and VoiceStudio are studios that clone and dub. This does not clone anyone. It is one small model with two English voices, and the point is the mess a person makes when they talk. ACE Music Flash writes a song. This speaks a line. His own check, a speech recognizer on 90 passages, got 3.60% of the words wrong, and 8.5% on long replies. Numbers and letters were wrong about 1 in 10. A listen on cloudy.so is not a bench against another model.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "Voicebox",
+          "url": "https://nimaaksoy.com/radar/voicebox"
+        },
+        {
+          "name": "VoiceStudio",
+          "url": "https://nimaaksoy.com/radar/voicestudio"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "Nishant Aklecha put Caramel-2 on GitHub on December 16. It is a 1.1B voice model that runs on a MacBook, offline, with two English voices that can laugh, hesitate, and stutter. Apache-2.0, including commercial use if you keep the notice. No voice clone. English only. The speed and error numbers are his.\n\nhttps://nimaaksoy.com/radar/caramel-2",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If a product needs a voice, the usual path is a hosted API or a clone you may not have rights to. Nishant Aklecha open-sourced Caramel-2 on December 16. It is a 1.1B model, distilled from OpenBMB's VoxCPM2, and it runs offline on a Mac with Apple Silicon. Two English voices, six tones, and it can pause, hesitate, stutter, and laugh. Apache-2.0. Commercial use is allowed if you keep the notice and credit Cloudy. There is no voice clone, and it does not speak other languages. Long replies and phone numbers are where his own test slips. He has not compared it with other models. The Mac speed numbers are his, on an M3 Pro, after the model is loaded.\n\nhttps://nimaaksoy.com/radar/caramel-2",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
