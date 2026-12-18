@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17T07:11:02.000Z",
+  "updatedAt": "2026-12-18T07:09:59Z",
   "source": "github-api",
-  "repoCount": 167,
-  "itemCount": 179,
+  "repoCount": 168,
+  "itemCount": 180,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -869,6 +869,11 @@
       "stars": 511,
       "repo": "naklecha/caramel-2",
       "fetchedAt": "2026-12-17T07:11:02.000Z"
+    },
+    "droidpod": {
+      "stars": 541,
+      "repo": "HyunSeob/droidpod",
+      "fetchedAt": "2026-12-18T07:09:59Z"
     }
   },
   "byRepo": {
@@ -1777,6 +1782,14 @@
         "caramel-2"
       ],
       "fetchedAt": "2026-12-17T07:11:02.000Z"
+    },
+    "HyunSeob/droidpod": {
+      "stars": 541,
+      "fullName": "HyunSeob/droidpod",
+      "slugs": [
+        "droidpod"
+      ],
+      "fetchedAt": "2026-12-18T07:09:59Z"
     }
   },
   "errors": [
