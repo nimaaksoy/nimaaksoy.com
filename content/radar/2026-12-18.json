@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "slug": "droidpod",
+      "name": "DroidPod",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "image": "https://opengraph.githubassets.com/1/HyunSeob/droidpod",
+      "homepage": "https://hyunseob.github.io/droidpod/",
+      "tags": ["mobile", "mcp"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "hasMcp": true,
+      "take": {
+        "en": "HyunSeob open-sourced an Android app that turns a spare phone into an MCP server, so an agent can use apps after the computer is off.",
+        "fa": ""
+      },
+      "why": {
+        "en": "A coding agent that lives on a laptop goes blind when the phone leaves the desk. This keeps the phone reachable over HTTPS. You need a Tailscale account, and the default network mode publishes the endpoint. OAuth is still required. It will not unlock the phone. A bank site open in Chrome is not on the protected-app list.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "DroidPod is the MIT project in HyunSeob/droidpod. The repo opened on December 10, and v0.9.0 shipped on December 18 with an APK and checksums. It targets Android 9 and newer on ARM, and the author calls it an early release. An embedded Go server on the phone handles Tailscale, TLS, OAuth, and MCP. Android services read the screen, tap, type, and watch notifications. The agent usually gets a compact text tree, and can request a JPEG when the tree is not enough. The booking clip on the README is labeled a simulation.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "Download the APK from the latest GitHub release and compare it with SHA256SUMS.txt. On the phone, allow notifications, Accessibility, and notification access, then turn off battery optimization for the app. Android 13 and newer may ask you to allow restricted settings first. Sign in to Tailscale, enable MagicDNS and HTTPS certificates, and wait until the home screen says LIVE. Pick protected apps before you pair. Paste the MCP URL into a client that supports remote MCP over Streamable HTTP. Type the six-digit code only on the consent page at that same host. A first check is phone_status. Control access also needs the phone unlocked. Pause blocks new requests across restarts. Revoke All drops paired clients.",
+        "fa": ""
+      },
+      "different": {
+        "en": "Pinky keeps the agent on your computer and mirrors the phone over USB or Wi-Fi, then freezes a payment until you allow it. Andee installs the agent on the phone and brings its own model key. DroidPod does neither. The phone is only the tool server, and the computer can be off once Tailscale is up. It still cannot enter a PIN, a pattern, or a password. Sensitive App Guard follows a list you write, and it cannot recognize a banking site inside a browser. Android 12 and 14 have no real-device reports yet. Android 9 and 11 were tried on emulators.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "Pinky",
+          "url": "https://nimaaksoy.com/radar/pinky"
+        },
+        {
+          "name": "Andee",
+          "url": "https://nimaaksoy.com/radar/andee"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "HyunSeob put DroidPod on GitHub on December 10. v0.9.0 landed December 18. One APK turns a spare Android phone into an MCP server, so an agent can read the screen and use apps after the computer is off. MIT. No root, no USB debugging. You need Tailscale. The default network mode is open to the internet, and OAuth is still required. It cannot type a PIN. The demo clip is a simulation.\n\nhttps://nimaaksoy.com/radar/droidpod",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If an agent only sees the phone while a laptop is plugged in, the phone is still a dead end. HyunSeob open-sourced DroidPod on December 10, and v0.9.0 shipped December 18. The MCP server runs on the Android phone itself. No root, no USB debugging, MIT. You sign in to Tailscale, pair with a six-digit code on the phone’s own consent page, and the agent you already use can call 23 tools. Public Funnel is the default, so the endpoint is on the internet unless you switch to Tailnet Only. OAuth is required either way. It will not enter a PIN. The protected-app list does not catch a bank website in the browser. The booking clip in the README is a simulation.\n\nhttps://nimaaksoy.com/radar/droidpod",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
