@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T07:09:59Z",
+  "updatedAt": "2026-12-19T07:18:32Z",
   "source": "github-api",
-  "repoCount": 168,
-  "itemCount": 180,
+  "repoCount": 169,
+  "itemCount": 181,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -874,6 +874,11 @@
       "stars": 541,
       "repo": "HyunSeob/droidpod",
       "fetchedAt": "2026-12-18T07:09:59Z"
+    },
+    "rattle": {
+      "stars": 12705,
+      "repo": "anthropics/rattle",
+      "fetchedAt": "2026-12-19T07:18:32Z"
     }
   },
   "byRepo": {
@@ -1790,6 +1795,14 @@
         "droidpod"
       ],
       "fetchedAt": "2026-12-18T07:09:59Z"
+    },
+    "anthropics/rattle": {
+      "stars": 12705,
+      "fullName": "anthropics/rattle",
+      "slugs": [
+        "rattle"
+      ],
+      "fetchedAt": "2026-12-19T07:18:32Z"
     }
   },
   "errors": [
