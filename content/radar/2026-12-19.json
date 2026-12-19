@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "slug": "rattle",
+      "name": "Rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "image": "https://opengraph.githubassets.com/1/anthropics/rattle",
+      "tags": ["language", "verification"],
+      "verdict": "must-watch",
+      "source": "github",
+      "take": {
+        "en": "Anthropic open-sourced a Rust-like language that proves a program, then proves the x86 bytes Linux loads still match.",
+        "fa": ""
+      },
+      "why": {
+        "en": "If an agent writes the code, a green test is not the same as knowing the binary does what the contract says. This is Anthropic's research preview for that gap. The README says it is not maintained, not audited, and not for checking untrusted or malicious code. A pass is not a security guarantee. The proofs stop at a model of the processor and the kernel, and that match is tested, not proved.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "Rattle is the Apache-2.0 project in anthropics/rattle. Anthropic PBC opened the repo on December 17. The README calls it a research preview, not maintained, and not accepting contributions. Functions take requires and ensures contracts written in AnTT, their proof assistant. The compiler turns those into proof obligations over its intermediate code. A verified backend then lowers that to an x86 Linux executable and has to prove the bytes still mean the same thing. The front end that turns source into that intermediate code is trusted, because the surface language has no defined semantics yet. The same repo includes AnTT, which has checked a translation of more than 230,000 theorems from Lean's Mathlib, and a model of x86 and Linux that can boot a kernel to a shell. AnTT's kernel is new, and the threat model says no person has read it line by line.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "You need x86-64 Linux with AVX2. The small examples need 16 GB of memory, about 10 GB of disk, gcc, and Bazel installed as bazel. Building the compiler from source also needs rustup and 32 GB, and the README says that takes four to six hours on 12 cores. From the rattle folder, piping hello into bazel run //tests/programs/cat proves a program that copies its input, then runs it. rattle build --unproved skips every proof. That build has no guarantees, and the docs say even safe code can corrupt memory. The language only targets x86-64 Linux, with no glibc and no package registry. Two skills in the repo are written so a model can draft Rattle and AnTT.",
+        "fa": ""
+      },
+      "different": {
+        "en": "Truss is a language where the agent writes a proof beside the code, and another program checks that proof. Anneal reads Rust your compiler already built and asks Lean whether it matches a spec. Rattle is the language the program is written in, and the compiler is supposed to carry the proof down to the executable. You can start from a Rust dialect with no contracts and get memory-safety proofs, often without writing a proof by hand. A verified build can still die when it runs out of stack, and the backend's theorem allows a stack overflow at any call, so a crash can satisfy the contract. Their zlib, proved including the AVX-512 assembly, was about 1.5 times libdeflate in a preliminary bench. That number is theirs. A translated proof of the generalized Riemann hypothesis is in the repo, and it has not been peer-reviewed.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "Truss",
+          "url": "https://nimaaksoy.com/radar/truss"
+        },
+        {
+          "name": "Anneal",
+          "url": "https://nimaaksoy.com/radar/anneal"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "Anthropic put Rattle on GitHub on December 17. It is a Rust-like language, Apache-2.0, where contracts are proved and a verified backend has to show the x86 Linux bytes still match. Research preview. Not maintained, not audited, and the README says not to use it on untrusted code. The proofs stop at a model of the processor.\n\nhttps://nimaaksoy.com/radar/rattle",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If an agent is writing the code, a passing test still does not tell you the binary matches the contract. Anthropic open-sourced Rattle on December 17. It looks like Rust, contracts are written in their proof assistant AnTT, and a verified backend has to prove the x86 Linux executable still means the same thing. Apache-2.0. The README calls it a research preview. It is not maintained, it is not accepting contributions, it is not security audited, and it is not for checking untrusted code. You need x86-64 Linux. Building the compiler from source takes four to six hours and 32 GB, on their numbers. A verified program can still die on a stack overflow, and that crash can satisfy the contract. The proofs stop at a model of the chip and the kernel. That match is tested, not proved.\n\nhttps://nimaaksoy.com/radar/rattle",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
