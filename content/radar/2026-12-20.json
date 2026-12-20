@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "slug": "anarlog",
+      "name": "anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "image": "https://opengraph.githubassets.com/1/fastrepl/anarlog",
+      "homepage": "https://anarlog.so",
+      "tags": ["meetings", "notes", "local-first"],
+      "verdict": "worth-testing",
+      "hasMcp": true,
+      "source": "github",
+      "take": {
+        "en": "Fastrepl open-sourced a meeting notepad that listens on your computer and never sends a bot into the call.",
+        "fa": ""
+      },
+      "why": {
+        "en": "Granola keeps the transcript in their cloud. A customer call, a price, or a hiring chat is the kind of audio you may not want on someone else's AWS. anarlog can transcribe on the device and summarize with a key you bring, or with Ollama. The optional Pro path is the catch. CloudSync turns on once encryption setup finishes, a signed-in chat that uses web search sends that query to Anarlog, and that cloud is in the US.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "anarlog is the MIT desktop app in fastrepl/anarlog. It used to be called Hyprnote. It records device audio, not a guest in Zoom, and stores notes in a local SQLite file you can export as Markdown. Version 2.0 replaced the Tauri shell with a native Rust UI on GPUI. On their macOS numbers, opening a list of 5,000 notes went from 4.4 seconds to a quarter of a second, and idle memory from 985 MiB to 52. Live transcription on the device needs an Apple Silicon Mac. Whisper runs in batches on Apple Silicon, Windows, and Linux. An Intel Mac needs a local transcription server or a provider you pick.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "On macOS 15 or later, brew install --cask anarlog. Windows and Linux builds are still beta, from anarlog.so/download. You pick the transcription model in Settings, then a separate model for summaries and chat. Ollama or LM Studio can write the summary with no Anarlog account. The same binary is a CLI and a local MCP server. anarlog mcp reads that SQLite file, opens no port, and does not send the meeting to Anarlog. The Mac App Store build leaves the CLI out, so you install it with cargo from apps/cli. GitHub Issues are off. Bugs go to their Discord.",
+        "fa": ""
+      },
+      "different": {
+        "en": "Otter can put a notetaker in a call you skip. Granola stays off the participant list, but the notes still live in their account and you cannot bring your own model. anarlog is the one you can fork. The community app is MIT. The enterprise folder is a separate commercial license, so a fork of the notepad is not a fork of the team controls. They claim no SOC 2. If you share a note, the summary goes out, and the recording goes out only if you also turn on Share audio.",
+        "fa": ""
+      },
+      "share": {
+        "x": {
+          "en": "anarlog is the open Granola alternative that never joins the call. It listens on your machine, keeps the notes in local SQLite, and can summarize with your own key or Ollama. The community app is MIT. Windows and Linux are still beta, and the optional Pro cloud is in the US.\n\nhttps://nimaaksoy.com/radar/anarlog",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If the meeting has a price or a hiring decision in it, you may not want that audio in someone else's cloud. anarlog is Fastrepl's local notepad for that. No bot joins the call. Notes sit in SQLite on your computer. Transcription can run on the device, and summaries can use a key you bring or Ollama. MIT for the community app. The enterprise folder is a separate commercial license. Windows and Linux are beta. Live on-device transcription needs an Apple Silicon Mac. Their optional cloud runs in the US, and CloudSync turns on once encryption setup finishes.\n\nhttps://nimaaksoy.com/radar/anarlog",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
