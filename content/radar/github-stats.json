@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T07:18:32Z",
+  "updatedAt": "2026-12-20T07:06:40Z",
   "source": "github-api",
-  "repoCount": 169,
-  "itemCount": 181,
+  "repoCount": 170,
+  "itemCount": 182,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -879,6 +879,11 @@
       "stars": 12705,
       "repo": "anthropics/rattle",
       "fetchedAt": "2026-12-19T07:18:32Z"
+    },
+    "anarlog": {
+      "stars": 11218,
+      "repo": "fastrepl/anarlog",
+      "fetchedAt": "2026-12-20T07:06:40Z"
     }
   },
   "byRepo": {
@@ -1803,6 +1808,14 @@
         "rattle"
       ],
       "fetchedAt": "2026-12-19T07:18:32Z"
+    },
+    "fastrepl/anarlog": {
+      "stars": 11218,
+      "fullName": "fastrepl/anarlog",
+      "slugs": [
+        "anarlog"
+      ],
+      "fetchedAt": "2026-12-20T07:06:40Z"
     }
   },
   "errors": [
