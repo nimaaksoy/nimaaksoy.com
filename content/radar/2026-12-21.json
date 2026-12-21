@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "slug": "gnm",
+      "name": "GNM",
+      "url": "https://github.com/google/GNM",
+      "image": "https://opengraph.githubassets.com/1/google/GNM",
+      "homepage": "https://google.github.io/GNM/",
+      "tags": ["3d", "avatars", "computer-vision"],
+      "verdict": "worth-testing",
+      "hasDemo": true,
+      "source": "github",
+      "take": {
+        "en": "Google open-sourced a 3D head you can fit from a normal photo or video, then drive as an OpenXR face.",
+        "fa": ""
+      },
+      "why": {
+        "en": "An avatar, a try-on, or a game face usually sits on a head model you are not allowed to ship. This one is Apache 2.0. The mouth has teeth and a tongue, and a camera shot can land on blendshapes a game engine already understands.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "GNM is Google's parametric head, in google/GNM. The July model, GNM Head, is 253 identity numbers and 383 expression numbers, with separate bases for the eyes and the tongue. On December 17 they added GNM Prediction, which turns a photo or a monocular video into that mesh. Weights are not in the git clone. The first from_remote call pulls them from Hugging Face or Kaggle into a local cache. The head paper is on arXiv. The prediction report is still marked coming soon.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "You need Python 3.12. Clone the repo and pip install the package. GNM.from_remote loads the head. For a picture, a landmark model marks 729 points, a mesh regressor guesses identity, expression, and pose, and a fitter tightens those guesses against the points. One shared identity can be solved across several photos. OpenXRConversion then writes 68 blendshapes. The small landmark preset is about 33 MB. The accurate landmark and mesh models are about 1.6 GB and 1.9 GB. A Colab notebook and an XR Blocks browser demo are in the docs.",
+        "fa": ""
+      },
+      "different": {
+        "en": "Older morphable heads often stop at the skin, or the weights are not yours to put in a product. Forma is a small kernel for cutting parts, not a face. GNM is the face, with a mouth interior, a commercial license, and a path from an ordinary camera to a rig. Google says the training set was consented or synthetic, and the parameters are for reconstruction, not for naming a person.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "Forma",
+          "url": "https://nimaaksoy.com/radar/forma"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "Google put a full 3D head under Apache 2.0. A photo or a video can fit it, eyes, teeth, and tongue included, and the new predictor maps that face onto 68 OpenXR blendshapes. The accurate checkpoints are about 2 GB. It is a reconstruction model, not a way to name a person.\n\nhttps://nimaaksoy.com/radar/gnm",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If you ship an avatar, a try-on, or a game face, the head is usually someone else's license. Google open-sourced GNM under Apache 2.0. Identity is 253 numbers, expression is 383, and the mouth has teeth and a tongue. On December 17 they added the predictor, so a photo or a monocular video becomes a mesh, then 68 OpenXR blendshapes. Weights download from Hugging Face or Kaggle on first use. The big ones are about 1.6 GB and 1.9 GB, and you need Python 3.12. They say the training data was consented or synthetic, and this is not a face-ID system.\n\nhttps://nimaaksoy.com/radar/gnm",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
