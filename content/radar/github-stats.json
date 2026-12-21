@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:06:40Z",
+  "updatedAt": "2026-12-21T07:12:02Z",
   "source": "github-api",
   "repoCount": 170,
   "itemCount": 182,
@@ -884,6 +884,11 @@
       "stars": 11218,
       "repo": "fastrepl/anarlog",
       "fetchedAt": "2026-12-20T07:06:40Z"
+    },
+    "gnm": {
+      "stars": 4815,
+      "repo": "google/GNM",
+      "fetchedAt": "2026-12-21T07:12:02Z"
     }
   },
   "byRepo": {
@@ -1816,6 +1821,14 @@
         "anarlog"
       ],
       "fetchedAt": "2026-12-20T07:06:40Z"
+    },
+    "google/GNM": {
+      "stars": 4815,
+      "fullName": "google/GNM",
+      "slugs": [
+        "gnm"
+      ],
+      "fetchedAt": "2026-12-21T07:12:02Z"
     }
   },
   "errors": [
