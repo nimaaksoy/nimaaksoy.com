@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T07:12:02Z",
+  "updatedAt": "2026-12-22T07:09:52Z",
   "source": "github-api",
-  "repoCount": 170,
-  "itemCount": 182,
+  "repoCount": 171,
+  "itemCount": 183,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -889,6 +889,11 @@
       "stars": 4815,
       "repo": "google/GNM",
       "fetchedAt": "2026-12-21T07:12:02Z"
+    },
+    "noca": {
+      "stars": 6756,
+      "repo": "NVIDIA/NOCA",
+      "fetchedAt": "2026-12-22T07:09:52Z"
     }
   },
   "byRepo": {
@@ -1829,6 +1834,14 @@
         "gnm"
       ],
       "fetchedAt": "2026-12-21T07:12:02Z"
+    },
+    "NVIDIA/NOCA": {
+      "stars": 6756,
+      "fullName": "NVIDIA/NOCA",
+      "slugs": [
+        "noca"
+      ],
+      "fetchedAt": "2026-12-22T07:09:52Z"
     }
   },
   "errors": [
