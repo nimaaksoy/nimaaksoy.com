@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "slug": "noca",
+      "name": "NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "image": "https://opengraph.githubassets.com/1/NVIDIA/NOCA",
+      "homepage": "https://docs.nvidia.com/noca/docs/overview",
+      "tags": ["agents", "sandbox"],
+      "verdict": "worth-testing",
+      "hasDemo": true,
+      "hasMcp": true,
+      "source": "github",
+      "take": {
+        "en": "NVIDIA open-sourced a computer-use agent that drives a separate machine, and keeps the model keys on yours.",
+        "fa": ""
+      },
+      "why": {
+        "en": "A clicker that shares your screen can also read a password or a customer file. This one puts the agent in a sandbox and the desktop somewhere else. The model still proposes the click. A router on your computer adds the provider key only when it forwards the request. v0.0.1 is a research toolkit. It is not a signed app you talk to.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "NOCA is the Apache-2.0 project in NVIDIA/NOCA, short for NVIDIA-Labs Open Computer Agent. The public tag is v0.0.1, published December 16. A Go CLI creates the sandbox through OpenShell 0.1.4, which the CLI downloads and checksums. The Python agent inside has a planner, executors, and an assessor, and it ships no weights. Planning and execution can point at different OpenAI-compatible endpoints. The paper is arXiv 2612.29645. Third-party pieces, including noVNC, keep their own licenses.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "The operator host is Linux, or a Mac with Apple Silicon. You need Docker and Cosign. Windows only works as the operator inside WSL2. You register a target: a Multipass Ubuntu desktop, a remote machine over SSH, or the machine you are on. Three HTTPS services on that target handle the screen, the browser, and the shell. Linux capture needs X11, so a Wayland-only session does not work. Native mode lets the agent plan and act. Codex mode runs Codex in the same sandbox. Lite mode is you sending each request, with no model route. On a Linux operator, the current CLI cannot finish managed controller setup onto a Linux target. Standalone controllers are the workaround. The eight-VM clip in the README is theirs.",
+        "fa": ""
+      },
+      "different": {
+        "en": "Freefall is a menu-bar app. You talk, it watches the Mac you are using, and it clicks. OpenShell is the policy sandbox coding agents already run in. NOCA is the computer-use layer on that sandbox, and the desktop is a different process, often a different machine. Their Claude Opus 5.5 runs report 88.1 percent full success on OSWorld 1.0, across 360 tasks, and 44.4 percent full success on OSWorld 2.1, across 108 tasks. Partial credit on 2.1 was 83 percent. Those figures are NVIDIA's, not an outside bench. A finished task is not a promise about your mail app. A locked screen stops capture.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "Freefall",
+          "url": "https://nimaaksoy.com/radar/freefall"
+        },
+        {
+          "name": "OpenShell",
+          "url": "https://nimaaksoy.com/radar/openshell"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "NVIDIA tagged NOCA v0.0.1 on December 16. The agent lives in an OpenShell sandbox and drives a separate desktop, browser, and shell. The model keys stay on the host. Apache-2.0. No weights included. You need Linux or an Apple Silicon Mac, plus Docker. Their OSWorld 1.0 figure is 88.1 percent full success with Claude Opus 5.5. That number is theirs.\n\nhttps://nimaaksoy.com/radar/noca",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If an agent can see your screen, it can see the thing you did not mean to share. NVIDIA open-sourced NOCA on December 16 as v0.0.1. The agent runs in an OpenShell sandbox. The desktop, browser, and shell sit on a linked machine, which can be a VM. Provider keys stay in a router on the operator host. They are not files in the sandbox. Apache-2.0 for NVIDIA's code. No model is bundled. Setup wants Docker, Cosign, and Linux or an Apple Silicon Mac. Linux screen capture needs X11, and a Linux operator cannot currently finish managed controller setup onto a Linux target. Their own Claude Opus 5.5 runs report 88.1 percent full success on OSWorld 1.0 and 44.4 percent on OSWorld 2.1, where partial credit was 83 percent. Those numbers are theirs.\n\nhttps://nimaaksoy.com/radar/noca",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
