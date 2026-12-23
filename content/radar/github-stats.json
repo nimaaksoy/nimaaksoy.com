@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T07:09:52Z",
+  "updatedAt": "2026-12-23T07:08:12Z",
   "source": "github-api",
-  "repoCount": 171,
-  "itemCount": 183,
+  "repoCount": 172,
+  "itemCount": 184,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -894,6 +894,11 @@
       "stars": 6756,
       "repo": "NVIDIA/NOCA",
       "fetchedAt": "2026-12-22T07:09:52Z"
+    },
+    "blood": {
+      "stars": 4752,
+      "repo": "anomalyco/blood",
+      "fetchedAt": "2026-12-23T07:08:12Z"
     }
   },
   "byRepo": {
@@ -1842,6 +1847,14 @@
         "noca"
       ],
       "fetchedAt": "2026-12-22T07:09:52Z"
+    },
+    "anomalyco/blood": {
+      "stars": 4752,
+      "fullName": "anomalyco/blood",
+      "slugs": [
+        "blood"
+      ],
+      "fetchedAt": "2026-12-23T07:08:12Z"
     }
   },
   "errors": [
