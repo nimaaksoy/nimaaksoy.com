@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "slug": "blood",
+      "name": "Blood",
+      "url": "https://github.com/anomalyco/blood",
+      "image": "https://opengraph.githubassets.com/1/anomalyco/blood",
+      "homepage": "https://blood-lang.org",
+      "tags": ["language", "compiler"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "take": {
+        "en": "Anomaly open-sourced a systems language whose compiler is written in itself.",
+        "fa": ""
+      },
+      "why": {
+        "en": "If an agent is writing the program, the wait is the compiler, and the lifetime notes are the other tax. Blood is Anomaly's try at a check that reuses the last result, a function that names the services it uses, and a skill the agent can read. The README is blunt about the rest. This is early pre-alpha, with no compatibility promise before 1.0. The ownership checker still accepts some unsafe programs. The crypto and TLS are unaudited. Do not put a production secret in them.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "Blood is the MIT project in anomalyco/blood. v0.0.19, tagged December 22, is the first public pre-alpha. The compiler and the standard library are written in Blood, and they compile to native code and to WebAssembly. Anomaly is the same org as OpenCode. They are not taking outside pull requests. The release archives come from private CI, and the notes say those builds are not byte-for-byte reproducible. A SHA-256 file ships with each archive. A skill in the repo tells a coding agent how to write Blood.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "On macOS or Linux, the install script in the repo puts blood on your PATH. blood new hello makes a project. blood test runs the tests. blood run starts it. macOS needs Apple Silicon and macOS 15. Linux needs glibc 2.27, Clang 16, and a Haswell or Zen CPU, or a Graviton2 or Raspberry Pi 5 on arm64. musl is not supported. Windows is experimental. A function lists the services it needs, and a test can hand it a fake file system or a fake clock. requires and ensures are checked while the program runs. They are not proofs. A package you download cannot use unsafe pointers. allow_ffi lets that package run native code with the whole program's privileges, and the security note says that is not a sandbox. Do not reuse a .blood folder from a repo you do not trust.",
+        "fa": ""
+      },
+      "different": {
+        "en": "Rattle tries to prove that the x86 bytes Linux loads still match the contract. Truss asks the agent to write a proof beside the code. Rust already checks ownership, and the compile loop is what the agent waits on. Blood is the language the program is written in. There is no garbage collector and no lifetime parameters. In their own 3.6 million lines, they say a one-line change to a compiler function took about 0.2 seconds. Their WebAssembly benchmark is 25 to 27 percent smaller than the Rust version of the same module, after gzip. Those numbers are theirs. A green check is not a memory-safety guarantee.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "Rattle",
+          "url": "https://nimaaksoy.com/radar/rattle"
+        },
+        {
+          "name": "Truss",
+          "url": "https://nimaaksoy.com/radar/truss"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "Anomaly shipped Blood v0.0.19 on December 22. The compiler is written in Blood. They say a one-line check in their own 3.6 million line tree took about 0.2 seconds. MIT. Early pre-alpha. The ownership checker has known gaps, and the crypto is unaudited. Apple Silicon or Linux with glibc. Windows is experimental.\n\nhttps://nimaaksoy.com/radar/blood",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If an agent is writing the program, a slow rebuild is the tax. Anomaly open-sourced Blood on December 22 as v0.0.19. The compiler and the standard library are written in Blood. MIT. They say a one-line check in their own 3.6 million line tree took about 0.2 seconds, and that a WebAssembly benchmark was 25 to 27 percent smaller than the Rust version after gzip. Those numbers are theirs. It is early pre-alpha, with no compatibility promise before 1.0. The ownership checker still accepts some unsafe programs. Crypto and TLS are unaudited, so do not put a production secret in them. macOS needs Apple Silicon. Linux needs glibc 2.27 and Clang 16. musl is out. Windows is experimental. They are not taking outside pull requests. The release builds come from private CI and are not byte-for-byte reproducible.\n\nhttps://nimaaksoy.com/radar/blood",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
