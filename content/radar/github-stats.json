@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T07:08:12Z",
+  "updatedAt": "2026-12-24T07:09:38Z",
   "source": "github-api",
-  "repoCount": 172,
-  "itemCount": 184,
+  "repoCount": 173,
+  "itemCount": 185,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -899,6 +899,11 @@
       "stars": 4752,
       "repo": "anomalyco/blood",
       "fetchedAt": "2026-12-23T07:08:12Z"
+    },
+    "openworkspace": {
+      "stars": 754,
+      "repo": "dream-num/openworkspace",
+      "fetchedAt": "2026-12-24T07:09:38Z"
     }
   },
   "byRepo": {
@@ -1855,6 +1860,14 @@
         "blood"
       ],
       "fetchedAt": "2026-12-23T07:08:12Z"
+    },
+    "dream-num/openworkspace": {
+      "stars": 754,
+      "fullName": "dream-num/openworkspace",
+      "slugs": [
+        "openworkspace"
+      ],
+      "fetchedAt": "2026-12-24T07:09:38Z"
     }
   },
   "errors": [
