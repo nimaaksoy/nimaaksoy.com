@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "slug": "openworkspace",
+      "name": "Open Workspace",
+      "url": "https://github.com/dream-num/openworkspace",
+      "image": "https://opengraph.githubassets.com/1/dream-num/openworkspace",
+      "homepage": "https://openworkspace.io/",
+      "tags": ["workspace", "agents", "office"],
+      "verdict": "worth-testing",
+      "hasApi": true,
+      "hasMcp": true,
+      "source": "github",
+      "take": {
+        "en": "The Univer team open-sourced the workspace around their office SDK, so a team and an agent share one self-hosted Drive, chat, and mail.",
+        "fa": ""
+      },
+      "why": {
+        "en": "An agent can already edit a spreadsheet. It still cannot see the email and the chat that explain the number, unless those live in the same place with the same permissions. This is that place, on a machine you run. v0.1.0-beta.2 is a prerelease. The README lists a whole company suite. That is not a reason to move a team onto it this week.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "Open Workspace is the Apache-2.0 project in dream-num/openworkspace, from the same group as Univer. The public tag is v0.1.0-beta.2, published December 23, and npm latest is that same beta. Office is the Univer editors: docs, sheets, slides, a whiteboard, and PDFs, with comments and version history. Drive, Chat, Meet, Mail, Calendar, tasks, projects, and Flows sit around them. The UI ships in English and Simplified Chinese, with a Google-style layout and a Slack-style one. A model is optional. The sample company, Northstar Meridian, opens with twenty simulated people and no API key.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "You need Node.js 24.7 or later. npx openworkspace.io start prints a one-time setup link and serves http://localhost:3010, or the next free port through 3030. Data lands in ~/.open-workspace. Choose Skip AI setup if you only want the files and the chat. ows start --without chat,meet turns those apps off. A coding agent connects to POST /workspace-api/mcp. With accounts on, it signs in through OAuth 2.1 and PKCE, and it can only do what that user can do. A draft in Chat stays private until you send it. Mail can use their Rust engine, Gmail, Microsoft 365, or IMAP. Calls through a PBX are a source build, not part of the npm start.",
+        "fa": ""
+      },
+      "different": {
+        "en": "Univer is the office SDK you embed in a product. This is the suite you run for a team. LoopX keeps goals and evidence beside a coding agent. Cloudflare OS was a desktop the agent lives in. Here the shared object is the file, the thread, and the mailbox. The free Univer license covers localhost and private LAN addresses. Several collaboration servers sharing one session need a multi-node license from Univer. SQLite is the default, and its writes take turns. A larger team is pointed at PostgreSQL 15, and that database cannot be converted back to SQLite.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "Univer",
+          "url": "https://nimaaksoy.com/radar/univer"
+        },
+        {
+          "name": "LoopX",
+          "url": "https://nimaaksoy.com/radar/loopx"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "The Univer team shipped Open Workspace v0.1.0-beta.2 on December 23. Drive, chat, mail, and the office editors, on a machine you run. Apache-2.0. An agent connects over MCP and only sees what that person can see. Node 24.7 or later. Still a beta. The free Univer license covers localhost and a private LAN.\n\nhttps://nimaaksoy.com/radar/openworkspace",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "An agent can edit a sheet. It still cannot see the email and the chat that explain the number. Dream-num, the Univer team, open-sourced Open Workspace on December 23 as v0.1.0-beta.2. Docs, sheets, slides, Drive, chat, mail, and calendar on a machine you run. Apache-2.0. npm latest is that beta. Node.js 24.7 or later. npx openworkspace.io start, then a one-time setup link, then localhost:3010. A model is optional. The sample company opens with no API key. A coding agent connects to POST /workspace-api/mcp and can only do what the person who approved it can do. A chat draft stays private until you send it. The free Univer license covers localhost and private LAN addresses. Several collaboration servers sharing one session need a multi-node license. SQLite writes take turns. It is a prerelease, not a company migration.\n\nhttps://nimaaksoy.com/radar/openworkspace",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
