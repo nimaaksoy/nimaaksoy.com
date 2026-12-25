@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "slug": "reverse-api-engineer",
+      "name": "Reverse API Engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "image": "https://opengraph.githubassets.com/1/kalil0321/reverse-api-engineer",
+      "homepage": "https://reverseapi.dev",
+      "tags": ["api", "agents", "browser"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "take": {
+        "en": "Point it at a website and it writes a typed client for the calls that page actually made.",
+        "fa": ""
+      },
+      "why": {
+        "en": "A careers page or an internal dashboard often has no public API. Pasting cURL from DevTools dies on the next redesign, and an HTML scrape dies when the markup moves. This keeps the network calls and writes a client you can import. v0.19.0, tagged December 23, can also write a CLI and a read-only MCP server for that site. The recording still holds the cookies and tokens from the window it watched. Read the client before you run it. A script that returns rows is not permission from the site.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "Reverse API Engineer is the MIT project in kalil0321/reverse-api-engineer. You name a site and a goal, such as every open job on a careers page. A browser visits it, either you driving or an agent driving, and the traffic lands in a HAR file. A model then writes the client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. Python 3.11 or later. Intel macOS and 32-bit Windows are out, because the cryptography wheel dropped them. The public site is reverseapi.dev.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "uv tool install reverse-api-engineer, or pip install reverse-api-engineer. The CLI opens a session. Shift+Tab cycles three modes. Manual records the Chrome window you drive. Agent drives Playwright, Chrome DevTools, or the Vercel agent-browser CLI. Engineer rewrites a client from a HAR you already have. With generate_cli and generate_mcp on, a Python, JavaScript, or TypeScript run also writes a CLI and an MCP server over that client. The server only reads unless you set its write flag. Isolated mode is the rewrite only: credentials are replaced, a local Ollama model writes the file, and nothing is executed. npx skills add kalil0321/reverse-api-engineer teaches Claude Code, Codex, Cursor, and OpenCode the same CLI.",
+        "fa": ""
+      },
+      "different": {
+        "en": "Firecrawl turns a page into markdown. Chrome DevTools MCP lets an agent click and read the console. This keeps the HTTP calls and writes a client for next week. The report can say whether robots.txt was read, and whether the list looks complete. A run can finish ok and still warn that values look wrong. The optional sandbox holds the agent while it tests the client. It does not hold the client when you run it later, and that sandbox is not available on Windows. Sites with hard bot checks may block the capture or need you in the loop.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "Firecrawl",
+          "url": "https://nimaaksoy.com/radar/firecrawl"
+        },
+        {
+          "name": "Chrome DevTools MCP",
+          "url": "https://nimaaksoy.com/radar/chrome-devtools-mcp"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "Reverse API Engineer v0.19.0 landed on December 23. Point it at a site, it records the calls, and it writes a typed client in Python or nine other languages. MIT. The capture keeps the cookies from that window. Isolated mode strips those and uses a local Ollama model, but only for the rewrite, not the browse. A working script is not permission from the site.\n\nhttps://nimaaksoy.com/radar/reverse-api-engineer",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "A careers page often has no API, and the cURL you copied last month is already wrong. Reverse API Engineer watches the calls a page actually makes and writes a typed client from them. MIT. v0.19.0, tagged December 23, can also write a CLI and a read-only MCP server for that site. Python 3.11 or later. Intel macOS and 32-bit Windows are not supported. The recording holds the cookies and tokens from the window it watched. Isolated mode replaces those and uses a local Ollama model, but only for the rewrite. Agent and manual capture are refused in that mode. Read the client before you run it. A script that returns rows is not permission from the site.\n\nhttps://nimaaksoy.com/radar/reverse-api-engineer",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
