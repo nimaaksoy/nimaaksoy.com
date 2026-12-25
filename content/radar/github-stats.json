@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T07:09:38Z",
+  "updatedAt": "2026-12-25T07:10:16Z",
   "source": "github-api",
-  "repoCount": 173,
-  "itemCount": 185,
+  "repoCount": 175,
+  "itemCount": 187,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -904,6 +904,11 @@
       "stars": 754,
       "repo": "dream-num/openworkspace",
       "fetchedAt": "2026-12-24T07:09:38Z"
+    },
+    "reverse-api-engineer": {
+      "stars": 10473,
+      "repo": "kalil0321/reverse-api-engineer",
+      "fetchedAt": "2026-12-25T07:10:16Z"
     }
   },
   "byRepo": {
@@ -1868,6 +1873,14 @@
         "openworkspace"
       ],
       "fetchedAt": "2026-12-24T07:09:38Z"
+    },
+    "kalil0321/reverse-api-engineer": {
+      "stars": 10473,
+      "fullName": "kalil0321/reverse-api-engineer",
+      "slugs": [
+        "reverse-api-engineer"
+      ],
+      "fetchedAt": "2026-12-25T07:10:16Z"
     }
   },
   "errors": [
