@@ -914,6 +914,11 @@
       "stars": 10311,
       "repo": "pydantic/monty",
       "fetchedAt": "2026-12-26T07:09:58Z"
+    },
+    "matchering": {
+      "stars": 2792,
+      "fetchedAt": "2026-12-26T10:49:33Z",
+      "repo": "sergree/matchering"
     }
   },
   "byRepo": {
@@ -1894,6 +1899,10 @@
         "monty"
       ],
       "fetchedAt": "2026-12-26T07:09:58Z"
+    },
+    "sergree/matchering": {
+      "stars": 2792,
+      "fetchedAt": "2026-12-26T10:49:33Z"
     }
   },
   "errors": [
