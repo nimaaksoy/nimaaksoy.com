@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T07:10:16Z",
+  "updatedAt": "2026-12-26T07:09:58Z",
   "source": "github-api",
-  "repoCount": 175,
-  "itemCount": 187,
+  "repoCount": 176,
+  "itemCount": 188,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -909,6 +909,11 @@
       "stars": 10473,
       "repo": "kalil0321/reverse-api-engineer",
       "fetchedAt": "2026-12-25T07:10:16Z"
+    },
+    "monty": {
+      "stars": 10311,
+      "repo": "pydantic/monty",
+      "fetchedAt": "2026-12-26T07:09:58Z"
     }
   },
   "byRepo": {
@@ -1881,6 +1886,14 @@
         "reverse-api-engineer"
       ],
       "fetchedAt": "2026-12-25T07:10:16Z"
+    },
+    "pydantic/monty": {
+      "stars": 10311,
+      "fullName": "pydantic/monty",
+      "slugs": [
+        "monty"
+      ],
+      "fetchedAt": "2026-12-26T07:09:58Z"
     }
   },
   "errors": [
