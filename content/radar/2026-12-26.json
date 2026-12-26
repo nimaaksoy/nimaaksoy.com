@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "slug": "monty",
+      "name": "Monty",
+      "url": "https://github.com/pydantic/monty",
+      "image": "https://opengraph.githubassets.com/1/pydantic/monty",
+      "homepage": "https://pydantic.dev/docs/monty/",
+      "tags": ["sandbox", "agents", "python"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "take": {
+        "en": "Pydantic's sandbox runs the Python a model just wrote, without starting a container.",
+        "fa": ""
+      },
+      "why": {
+        "en": "A lot of agents now write a short program that calls your tools, instead of one tool call at a time. That program still has to run somewhere. A fresh container is most of a second, and you pay it on every new session. Monty keeps worker processes warm, and a new session is a checkout from that pool. On their own numbers, a warm checkout that runs 1 + 1 took 0.8 ms, and the same checkout plus ten REPL commands took 1.2 ms. Those figures are theirs, and the pool was already open. The package on PyPI and npm is 1.7.0, published November 24. GitHub has 1.8.0-beta.4 from December 18, and that beta is not what those installs give you.",
+        "fa": ""
+      },
+      "explanation": {
+        "en": "Monty is the MIT project in pydantic/monty, from the Pydantic team. The open-source piece is a library, not a hosted app. Python bindings need 3.11 or later. JavaScript gets the same workers through an npm package. In Rust, the crash-isolated pool is a separate crate from the in-process interpreter. There is no filesystem, no environment, and no network inside the sandbox unless you mount a directory or pass a function. That function runs on your side. The sandbox only sees what it returns. Pydantic also hosts the same workers in Logfire, under the name Agent Sandboxes. That path is not free, and it is not the package.",
+        "fa": ""
+      },
+      "howItWorks": {
+        "en": "uv add pydantic-monty, or npm install @pydantic/monty. You open a pool, check out a session, and feed it a string. Inputs go in as data. Host functions are a map of names to callbacks. A snapshot can freeze the session at a host call and resume later from those bytes. The VM enforces a memory cap and a time cap, so a string that tries to build a huge buffer raises MemoryError before the allocation. Type checking turns down a lot of missing APIs before they run. Async generators, exception groups, and async with are rejected at parse time. The in-process crate does not promise it will survive a crash or a timeout. The subprocess pool is the setup they call production.",
+        "fa": ""
+      },
+      "different": {
+        "en": "OpenShell is a policy sandbox a coding agent already runs in. NOCA puts a computer-use agent in that kind of box and points it at another desktop. Sandbox Runtime is an OS boundary around a process. Monty is the interpreter. It does not boot a container for each snippet, and it can pause mid-call. Their table puts a local Docker start at 195 ms and a sandboxing service at 1500 ms. Those rows are not pooled the same way. An escape from a local worker still lands on your machine. The hosted workers are the ones that keep the code off it. A callback you pass runs with your process's privileges. That is the door you opened, not a hole they forgot.",
+        "fa": ""
+      },
+      "similar": [
+        {
+          "name": "OpenShell",
+          "url": "https://nimaaksoy.com/radar/openshell"
+        },
+        {
+          "name": "NOCA",
+          "url": "https://nimaaksoy.com/radar/noca"
+        }
+      ],
+      "share": {
+        "x": {
+          "en": "Pydantic's Monty 1.7.0 is the Python sandbox for code a model just wrote. MIT. They say a warm checkout plus ten REPL commands took 1.2 ms. That number is theirs. Python 3.11 or later. It is a subset, not all of Python. The in-process crate does not promise crash isolation. The subprocess pool is the one they call production.\n\nhttps://nimaaksoy.com/radar/monty",
+          "fa": ""
+        },
+        "linkedin": {
+          "en": "If an agent writes a short program instead of ten tool calls, that program still has to run somewhere. Pydantic open-sourced Monty for that. The package on PyPI and npm is 1.7.0, from November 24. MIT. A new session is a checkout from a pool of worker processes, not a new container. They say a warm checkout plus ten REPL commands took 1.2 ms. That number is theirs, and the pool was already open. Python 3.11 or later. It aims at a CPython 3.15 subset, so a lot of Python is missing on purpose. No filesystem, environment, or network unless you grant it. A host function you pass runs with your process's privileges. The in-process crate does not promise it will survive a crash or a timeout. GitHub has a 1.8 beta from December 18 that pip and npm do not install. The hosted Logfire workers are a separate path, and they are not free.\n\nhttps://nimaaksoy.com/radar/monty",
+          "fa": ""
+        }
+      }
+    }
+  ]
+}
