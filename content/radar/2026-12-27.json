@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "slug": "matchering",
+      "name": "Matchering",
+      "url": "https://github.com/sergree/matchering",
+      "image": "https://opengraph.githubassets.com/1/sergree/matchering",
+      "homepage": "https://pypi.org/project/matchering/",
+      "take": {
+        "en": "Open-source reference mastering: make your mix match the loudness, tone, and width of a track you already like."
+      },
+      "why": {
+        "en": "AI musicians finish a song and still sound thin next to a release they admire. Matchering is the step after generation — not another songwriter. It takes your target and a reference and matches RMS, frequency balance, peaks, and stereo width. Useful next to Vocaler without competing with it."
+      },
+      "explanation": {
+        "en": "Matchering 2.0 is a Python library, Docker web app, and ComfyUI node for reference-based audio matching and mastering. You feed two files: TARGET (your mix) and REFERENCE (the sound you want). It returns a mastered target aimed at the same loudness, frequency response, peak level, and stereo width as the reference. GPL-3.0. Also shows up inside UVR5 as an audio tool. Hosted demos exist on Songmastr, MVSEP, and Moises."
+      },
+      "howItWorks": {
+        "en": "Install the Python package (or Docker / UVR5 / ComfyUI node). Point it at your mix and a reference song. Run the match. Export the mastered file. Needs Python 3.8+ and about 4 GB RAM; libsndfile on Linux. Brickwall limiting is handled by their open Hyrax limiter."
+      },
+      "different": {
+        "en": "This is mastering-by-reference, not text-to-music. No new melody or lyrics — it reshapes an existing mix toward a sonic target. That makes it complementary to AI song tools instead of another multi-engine studio."
+      },
+      "verdict": "worth-testing",
+      "share": {
+        "x": {
+          "en": "Open-source mastering that copies the feel of a reference track.\n\nYou drop your mix + a song you like. It matches loudness and tone. Not another AI songwriter — the step after you already have the song.\n\nhttps://nimaaksoy.com/radar/matchering"
+        },
+        "linkedin": {
+          "en": "Open-source mastering that copies the feel of a reference track.\n\nYou drop your mix + a song you like. It matches loudness and tone. Not another AI songwriter — the step after you already have the song.\n\nhttps://nimaaksoy.com/radar/matchering"
+        }
+      }
+    }
+  ]
+}
