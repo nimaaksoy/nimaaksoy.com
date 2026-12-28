@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "slug": "deformer",
+      "name": "DeFormer",
+      "url": "https://github.com/facebookresearch/DeFormer",
+      "image": "https://opengraph.githubassets.com/1/facebookresearch/DeFormer",
+      "homepage": "https://facebookresearch.github.io/DeFormer/",
+      "tags": ["music", "stems", "separation"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "take": {
+        "en": "Meta's open separator that splits one stereo mix into 12 instrument families, not the usual four stems."
+      },
+      "why": {
+        "en": "An AI musician often ends with a finished mix and then needs the vocal, the guitar, or the strings alone. Open separators still tend to stop at vocals, drums, bass, and other. DeFormer is that next cut. It does not write the song, so it sits next to a generator instead of replacing one. The weights are non-commercial."
+      },
+      "explanation": {
+        "en": "DeFormer 1.0.0 is the music source separation release in facebookresearch/DeFormer. Weights live on Hugging Face as facebook/DeFormer. One pass splits a stereo mix into drums, bass, vocals, piano, acoustic guitar, electric guitar, wind, pitched percussion, keys, sitar, sound effects, and strings. Or Tal and Yossi Adi wrote the paper, listed as ICLR 2027. Code and weights are CC-BY-NC 4.0. The repo opened on December 15, 2026. Hugging Face asks for your legal name, date of birth, and affiliation before the download."
+      },
+      "howItWorks": {
+        "en": "Accept the form on the model page, then log in with hf auth login. Clone the repo. You need Python 3.10 or later, and PyTorch 2.6 or later. Download one checkpoint. deformer_m.pt is 152.5 million parameters and the highest row in their table. The paper model and its adversarial fine-tune are 155.8 million. DeFormer-S is 46 million. Run pixi run separate, or load the checkpoint in Python and call Separator on CUDA. It reads 44.1 kHz stereo in 4-second windows, overlap-adds a full song, and resamples other rates."
+      },
+      "different": {
+        "en": "A Demucs-style split gives you four stems. This names twelve families in one model, including acoustic guitar apart from electric guitar. On their internal set, DeFormer-M scores 7.88 cSDR across all stems, and 5.66 once vocals, drums, and bass are left out. On public MoisesDB those means are 5.29 and 2.84. Those figures are theirs. cSDR is their chunk-level separation score, and higher is better. Sound effects and pitched percussion stay weak, about 1 dB or less on MoisesDB. A file out is not a release-ready isolated take. CC-BY-NC 4.0 blocks commercial use, so this is research and personal work, not a model you can ship inside a product."
+      },
+      "share": {
+        "x": {
+          "en": "Meta open-sourced DeFormer. One mix in, 12 stems out, acoustic guitar apart from electric. CC-BY-NC 4.0. Hugging Face gates the weights. Not a songwriter.\n\nhttps://nimaaksoy.com/radar/deformer"
+        },
+        "linkedin": {
+          "en": "Most open stem tools still stop at vocals, drums, bass, and a leftover called other. Meta's DeFormer 1.0.0 also pulls piano, acoustic guitar, electric guitar, wind, pitched percussion, keys, sitar, sound effects, and strings. The repo opened December 15, 2026. Or Tal and Yossi Adi, paper listed as ICLR 2027. Code and weights are CC-BY-NC 4.0, and Hugging Face asks for your legal name, date of birth, and affiliation before download. DeFormer-M is 152.5 million parameters. On their MoisesDB table the mean score is 5.29 cSDR, and 2.84 once vocals, drums, and bass are left out. Those numbers are theirs. Sound effects and pitched percussion stay weak. It reads 44.1 kHz stereo in 4-second windows. This does not write a song. Non-commercial, so it is not something you drop into a paid product.\n\nhttps://nimaaksoy.com/radar/deformer"
+        }
+      }
+    }
+  ]
+}
