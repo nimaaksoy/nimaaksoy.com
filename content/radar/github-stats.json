@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T07:09:58Z",
+  "updatedAt": "2026-12-28T07:31:03Z",
   "source": "github-api",
-  "repoCount": 176,
-  "itemCount": 188,
+  "repoCount": 178,
+  "itemCount": 190,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -919,6 +919,11 @@
       "stars": 2792,
       "fetchedAt": "2026-12-26T10:49:33Z",
       "repo": "sergree/matchering"
+    },
+    "deformer": {
+      "stars": 1058,
+      "fetchedAt": "2026-12-28T07:31:03Z",
+      "repo": "facebookresearch/DeFormer"
     }
   },
   "byRepo": {
@@ -1903,6 +1908,14 @@
     "sergree/matchering": {
       "stars": 2792,
       "fetchedAt": "2026-12-26T10:49:33Z"
+    },
+    "facebookresearch/DeFormer": {
+      "stars": 1058,
+      "fullName": "facebookresearch/DeFormer",
+      "slugs": [
+        "deformer"
+      ],
+      "fetchedAt": "2026-12-28T07:31:03Z"
     }
   },
   "errors": [
@@ -2057,5 +2070,5 @@
       "reset": "1785697432"
     }
   ],
-  "generatedAt": "2026-12-17T07:11:02.000Z"
+  "generatedAt": "2026-12-28T07:31:03Z"
 }
