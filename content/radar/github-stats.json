@@ -924,6 +924,11 @@
       "stars": 1058,
       "fetchedAt": "2026-12-28T07:31:03Z",
       "repo": "facebookresearch/DeFormer"
+    },
+    "walzer": {
+      "stars": 1041,
+      "fetchedAt": "2026-12-29T07:06:02Z",
+      "repo": "DominikScholz/walzer"
     }
   },
   "byRepo": {
@@ -1916,6 +1921,14 @@
         "deformer"
       ],
       "fetchedAt": "2026-12-28T07:31:03Z"
+    },
+    "DominikScholz/walzer": {
+      "stars": 1041,
+      "fullName": "DominikScholz/walzer",
+      "slugs": [
+        "walzer"
+      ],
+      "fetchedAt": "2026-12-29T07:06:02Z"
     }
   },
   "errors": [
