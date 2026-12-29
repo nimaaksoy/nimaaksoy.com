@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "slug": "walzer",
+      "name": "Walzer",
+      "url": "https://github.com/DominikScholz/walzer",
+      "image": "https://opengraph.githubassets.com/1/DominikScholz/walzer",
+      "homepage": "https://dominikscholz.github.io/walzer/",
+      "tags": ["music", "audio", "code"],
+      "verdict": "worth-testing",
+      "hasDemo": true,
+      "source": "github",
+      "take": {
+        "en": "A small music engine where a song is a few lines of JavaScript, and the same Rust player runs it in a browser or inside an app."
+      },
+      "why": {
+        "en": "A game, a site, or an agent often needs music that can change with the scene, not another finished MP3. Walzer is built for that job. It does not sing a prompt into a vocal, so it sits next to a generator instead of replacing one. The language is still early, and a song that plays today may need a migration next week."
+      },
+      "explanation": {
+        "en": "Dominik Scholz's Walzer is an editor plus a renderer. The npm package is walzerjs 0.2.0. A song is a JavaScript module that compiles to a JSON score, and that score has no JavaScript left in it. One Rust engine plays the score in the browser as WASM, or natively as a Rust crate and a C library. The README puts the gzipped WASM at about 350 KB, plus the samples the song actually uses. The repo opened on December 7, 2026. Walzer's own code is MIT. npm 0.1.0 was unpublished on December 8, and 0.2.0 is a new language. Songs written for 0.1.0 do not carry over. The changelog on main already renames score fields again after 0.2.0."
+      },
+      "howItWorks": {
+        "en": "Open the browser editor, or install walzerjs. A track starts as note(), sound(), degree(), or chord(), then methods such as .sound(), .lpf(), .room(), and .duck() change it. song() sets the bpm, the bar count, and the tracks. Put a part under 0.5 and it fades in when the app raises intensity to 0.5. In the editor, an edit takes over at the next bar. From a checkout you need Node.js 22.12 or newer. npm run render -- song.music.js --wasm writes a WAV with the checked-in WASM build. If a sample cannot be loaded, the render stops and names it. --fetch-samples downloads the on-demand packs."
+      },
+      "different": {
+        "en": "Tidal Cycles and Strudel also write music as short notation, and Walzer's strings borrow those symbols. It does not run their code, and the contributing rules tell agents not to read their docs. The point is a song small enough to embed, with sampled instruments, filters, reverb, and sidechain, plus one intensity control for layers. Bundled drums include the uzu-drumkit under the Unlicense, and CC0 piano and percussion from the Versilian library. Some pads come from the FluidR3 soundfont under MIT. Dirt-Samples and the drum-machine pack have no verified license. They stay opt-in, and the docs say not to ship a WAV that used them. The notation is experimental."
+      },
+      "share": {
+        "x": {
+          "en": "Walzer treats a song as a short JavaScript file. The same Rust engine plays it in the browser or inside an app, samples and sidechain included. MIT code. The language is still moving.\n\nhttps://nimaaksoy.com/radar/walzer"
+        },
+        "linkedin": {
+          "en": "Dominik Scholz open-sourced Walzer, npm package walzerjs 0.2.0. A song is a JavaScript module that compiles to a JSON score, and one Rust engine plays that score in the browser as WASM or natively as a crate and a C library. The README puts the gzipped WASM at about 350 KB, plus the samples you use. The repo opened December 7, 2026. Own code is MIT. Version 0.1.0 was pulled from npm on December 8, and 0.2.0 does not run songs from that release or from Strudel and Tidal. Bundled drums include the uzu-drumkit (Unlicense) and CC0 Versilian piano. Dirt-Samples have no verified license and stay opt-in. This does not write a vocal from a prompt. The notation can still change.\n\nhttps://nimaaksoy.com/radar/walzer"
+        }
+      }
+    }
+  ]
+}
