@@ -9,6 +9,8 @@ import {
   IconMail,
 } from "@tabler/icons-react";
 
+const SKILLS_URL = "https://skills.vocaler.ai";
+
 const socials = [
   {
     label: "GitHub",
@@ -65,23 +67,25 @@ export default function SiteFooter() {
               <Link href="/radar" className="transition hover:text-[#2CFF05]">
                 Radar
               </Link>
+              <Link href="/prompts" className="transition hover:text-[#2CFF05]">
+                Prompts
+              </Link>
+              <a
+                href={SKILLS_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="transition hover:text-[#2CFF05]"
+              >
+                Skills
+              </a>
               <Link href="/today" className="transition hover:text-[#2CFF05]">
                 Today
               </Link>
               <Link href="/tools" className="transition hover:text-[#2CFF05]">
                 Tools
               </Link>
-              <Link href="/prompts" className="transition hover:text-[#2CFF05]">
-                Prompts
-              </Link>
-              <Link href="/skills" className="transition hover:text-[#2CFF05]">
-                Skills
-              </Link>
               <Link href="/stats" className="transition hover:text-[#2CFF05]">
                 Stats
-              </Link>
-              <Link href="/sponsor" className="transition hover:text-[#2CFF05]">
-                Sponsor
               </Link>
               <Link href="/#connect" className="transition hover:text-[#2CFF05]">
                 Connect

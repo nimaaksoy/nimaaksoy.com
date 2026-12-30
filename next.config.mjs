@@ -30,6 +30,20 @@ const nextConfig = {
       "./node_modules/ffprobe-static/bin/linux/x64/**",
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: "/sponsor",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/sponsor/:path*",
+        destination: "/",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

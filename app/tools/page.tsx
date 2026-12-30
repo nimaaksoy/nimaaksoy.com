@@ -51,8 +51,8 @@ const toolCards: ToolCard[] = [
     name: "Skills",
     description:
       "Reusable AI skills for focused agent workflows, writing, research, and creator operations.",
-    cta: "→ nimaaksoy.com/skills",
-    href: "/skills",
+    cta: "→ skills.vocaler.ai",
+    href: "https://skills.vocaler.ai",
   },
   {
     name: "PDF",

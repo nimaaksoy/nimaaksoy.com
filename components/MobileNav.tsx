@@ -10,6 +10,7 @@ export type MobileNavItem = {
   label: string;
   href: string;
   isActive: boolean;
+  external?: boolean;
 };
 
 type MobileNavProps = {
@@ -88,20 +89,38 @@ export default function MobileNav({ items, githubUrl }: MobileNavProps) {
           aria-label="Mobile"
           className="mx-auto flex w-full max-w-[1280px] flex-col px-5 pb-5 pt-2"
         >
-          {items.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              tabIndex={open ? undefined : -1}
-              aria-current={item.isActive ? "page" : undefined}
-              onClick={() => setOpen(false)}
-              className={`border-b border-[#1A1A1A] py-4 font-jetbrains text-[12px] uppercase tracking-[0.16em] transition-colors focus:outline-none focus:ring-2 focus:ring-[#2CFF05] ${
-                item.isActive ? "text-[#2CFF05]" : "text-[#EAEAEA] hover:text-[#2CFF05]"
-              }`}
-            >
-              {item.label}
-            </Link>
-          ))}
+          {items.map((item) => {
+            const className = `border-b border-[#1A1A1A] py-4 font-jetbrains text-[12px] uppercase tracking-[0.16em] transition-colors focus:outline-none focus:ring-2 focus:ring-[#2CFF05] ${
+              item.isActive ? "text-[#2CFF05]" : "text-[#EAEAEA] hover:text-[#2CFF05]"
+            }`;
+            if (item.external) {
+              return (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  tabIndex={open ? undefined : -1}
+                  onClick={() => setOpen(false)}
+                  className={className}
+                >
+                  {item.label}
+                </a>
+              );
+            }
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                tabIndex={open ? undefined : -1}
+                aria-current={item.isActive ? "page" : undefined}
+                onClick={() => setOpen(false)}
+                className={className}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
 
           <a
             href={githubUrl}
