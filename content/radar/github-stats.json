@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T07:31:03Z",
+  "updatedAt": "2026-12-30T07:16:31Z",
   "source": "github-api",
-  "repoCount": 178,
-  "itemCount": 190,
+  "repoCount": 180,
+  "itemCount": 192,
   "bySlug": {
     "opencut": {
       "stars": 80500,
@@ -929,6 +929,11 @@
       "stars": 1041,
       "fetchedAt": "2026-12-29T07:06:02Z",
       "repo": "DominikScholz/walzer"
+    },
+    "muscriptor": {
+      "stars": 2368,
+      "fetchedAt": "2026-12-30T07:16:31Z",
+      "repo": "muscriptor/muscriptor"
     }
   },
   "byRepo": {
@@ -1929,6 +1934,14 @@
         "walzer"
       ],
       "fetchedAt": "2026-12-29T07:06:02Z"
+    },
+    "muscriptor/muscriptor": {
+      "fullName": "muscriptor/muscriptor",
+      "slugs": [
+        "muscriptor"
+      ],
+      "stars": 2368,
+      "fetchedAt": "2026-12-30T07:16:31Z"
     }
   },
   "errors": [
@@ -2083,5 +2096,5 @@
       "reset": "1785697432"
     }
   ],
-  "generatedAt": "2026-12-28T07:31:03Z"
+  "generatedAt": "2026-12-30T07:16:31Z"
 }
