@@ -7,6 +7,7 @@ import SiteFooter from "@/components/SiteFooter";
 import { indexPath } from "@/lib/radar-shared";
 
 const GITHUB_URL = "https://github.com/nimaaksoy/nimaaksoy.com";
+const SKILLS_URL = "https://skills.vocaler.ai";
 
 type SiteChromeProps = {
   children: ReactNode;
@@ -21,24 +22,18 @@ function navClass(isActive: boolean) {
 
 export function SiteChrome({ children, active }: SiteChromeProps) {
   const radarHref = indexPath();
-  const hasSponsorMobileBanner =
-    active === "sponsor" ||
-    active === "prompts" ||
-    active === "skills" ||
-    active === "radar" ||
-    active === "today" ||
-    active === "tools" ||
-    active === "stats";
 
+  // Header stays tight: primary surfaces only. Today / Tools / Stats live in footer.
   const navItems = [
-    { label: "Home", href: "/", isActive: active === "home" },
-    { label: "Radar", href: radarHref, isActive: active === "radar" },
-    { label: "Today", href: "/today", isActive: active === "today" },
-    { label: "Prompts", href: "/prompts", isActive: active === "prompts" },
-    { label: "Skills", href: "/skills", isActive: active === "skills" },
-    { label: "Tools", href: "/tools", isActive: active === "tools" },
-    { label: "Stats", href: "/stats", isActive: active === "stats" },
-    { label: "Sponsor", href: "/sponsor", isActive: active === "sponsor" },
+    { label: "Home", href: "/", isActive: active === "home", external: false },
+    { label: "Radar", href: radarHref, isActive: active === "radar", external: false },
+    { label: "Prompts", href: "/prompts", isActive: active === "prompts", external: false },
+    {
+      label: "Skills",
+      href: SKILLS_URL,
+      isActive: active === "skills",
+      external: true,
+    },
   ];
 
   return (
@@ -54,11 +49,23 @@ export function SiteChrome({ children, active }: SiteChromeProps) {
             NIMA AKSOY
           </Link>
           <div className="hidden items-center gap-8 font-jetbrains text-[12px] uppercase tracking-[0.14em] md:flex">
-            {navItems.map((item) => (
-              <Link key={item.href} href={item.href} className={navClass(item.isActive)}>
-                {item.label}
-              </Link>
-            ))}
+            {navItems.map((item) =>
+              item.external ? (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className={navClass(item.isActive)}
+                >
+                  {item.label}
+                </a>
+              ) : (
+                <Link key={item.href} href={item.href} className={navClass(item.isActive)}>
+                  {item.label}
+                </Link>
+              ),
+            )}
             <a
               href={GITHUB_URL}
               target="_blank"
@@ -76,13 +83,7 @@ export function SiteChrome({ children, active }: SiteChromeProps) {
         </div>
       </nav>
 
-      <main
-        className={
-          hasSponsorMobileBanner ? "pt-[100px] md:pt-[108px] lg:pt-16" : "pt-14 md:pt-16"
-        }
-      >
-        {children}
-      </main>
+      <main className="pt-14 md:pt-16">{children}</main>
 
       <SiteFooter />
     </div>
