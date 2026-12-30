@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "slug": "muscriptor",
+      "name": "MuScriptor",
+      "url": "https://github.com/muscriptor/muscriptor",
+      "image": "https://opengraph.githubassets.com/1/muscriptor/muscriptor",
+      "homepage": "https://muscriptor.kyutai.org",
+      "tags": ["music", "transcription", "midi"],
+      "verdict": "worth-testing",
+      "hasDemo": true,
+      "source": "github",
+      "take": {
+        "en": "Kyutai and Mirelo's open model that turns a recording into MIDI, then into sheet music, one instrument at a time."
+      },
+      "why": {
+        "en": "An AI musician often has the take and then needs the notes, not another mix. MuScriptor is that step. It does not sing a new song, so it sits next to a generator instead of replacing one. The weights are non-commercial, and a wobbly tempo still comes out messy."
+      },
+      "explanation": {
+        "en": "MuScriptor is the transcription release in muscriptor/muscriptor, from Kyutai and Mirelo. The PyPI package is muscriptor 0.4.0, published October 20, 2026. The repo opened July 2. Simon Rouard, Michael Krause, Axel Roebel, Carl-Johann Simon-Gabriel, and Alexandre Défossez wrote the paper, arXiv 2607.08168. Code is MIT. Weights are CC BY-NC 4.0 on Hugging Face, as muscriptor-small (103 million parameters), muscriptor-medium (307 million, the default), and muscriptor-large (1.4 billion). The architecture is a transformer decoder. The instrument map names 35 groups, including acoustic piano apart from electric piano, and acoustic, clean, and distorted guitar as separate tracks. A hosted page is at muscriptor.kyutai.org. The last push on main was November 29, a fix for MIDI playback going silent after the first run."
+      },
+      "howItWorks": {
+        "en": "Accept the CC BY-NC form on the Hugging Face model page, then run hf auth login. On Linux or Apple silicon, uvx muscriptor transcribe song.wav writes MIDI. uvx muscriptor serve opens the same page as the hosted one, on your machine. Windows needs uvx --torch-backend=cu128 for the GPU. An Intel Mac needs uvx --python 3.12. Pass --bpm and --quantize when you want the notes on a grid. --format sheets also writes MusicXML and PDFs, including guitar tab, but only if MuseScore 4 or newer is installed. Medium is the default. Small is the CPU option. Large wants a GPU. Apple silicon uses Metal. The local server rejects a file over 15 minutes. Their server comment says hour-long uploads reached 55 to 60 GB."
+      },
+      "different": {
+        "en": "Basic Pitch finds notes. This also names the instrument group and can engrave a score. NeuralNote is a plugin you drop in a DAW. This is a command, a local page, and a Python package. It does not split the mix into audio stems. Rubato without a steady beat still transcribes worse, and they say so. CC BY-NC 4.0 means you cannot ship the weights inside a paid product. A file out is a starting chart, not a finished score."
+      },
+      "share": {
+        "x": {
+          "en": "MuScriptor listens to a recording and writes the notes, instrument by instrument, plus a score if you have MuseScore 4. Kyutai and Mirelo. MIT code. Weights are CC BY-NC 4.0.\n\nhttps://nimaaksoy.com/radar/muscriptor"
+        },
+        "linkedin": {
+          "en": "Kyutai and Mirelo put MuScriptor on GitHub on July 2, and 0.4.0 shipped October 20. A recording goes in. MIDI comes out, split into 35 instrument groups, acoustic guitar apart from distorted. With MuseScore 4 it also writes MusicXML and PDFs. Small is 103 million parameters, medium 307 million, large 1.4 billion. Code is MIT. Weights are CC BY-NC 4.0, and Hugging Face makes you accept that before download. The local server stops at 15 minutes. This does not write a new song.\n\nhttps://nimaaksoy.com/radar/muscriptor"
+        }
+      }
+    }
+  ]
+}
