@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "slug": "music-skill",
+      "name": "music-skill",
+      "url": "https://github.com/owoevan-dev/music-skill",
+      "image": "https://opengraph.githubassets.com/1/owoevan-dev/music-skill",
+      "tags": ["music", "midi", "agent"],
+      "verdict": "worth-testing",
+      "source": "github",
+      "take": {
+        "en": "An agent writes every note, then plays, mixes and masters the piece on free sample banks. No song model."
+      },
+      "why": {
+        "en": "A game cue or a video bed often needs a bar you can fix, not another finished vocal. This is that step. It still will not sing, and the agent cannot hear, so a clean score is not a promise the mix works."
+      },
+      "explanation": {
+        "en": "music-skill is the Agent Skill in owoevan-dev/music-skill. Version 0.20.0 shipped on December 29, 2026. The repo opened November 2. Claude Code and Codex install it as a plugin. Other agents can add it with npx skills. The agent writes a score. A review script checks the notes against the plan and against the keys each sampled instrument covers. FluidSynth plays the banks. Surge XT is optional, with 3,008 patches. You get MP3, WAV and FLAC, the MIDI, a stem for each part, and the project file. Own code is MIT, except surge_host.py, surgefx_host.py and vst3_host.py, which are GPL-3.0-or-later because that is Surge XT's licence. Rendering is on the CPU. There is no GPU step and no text-to-song model. selfcheck.py runs 367 checks, and CI runs them on Ubuntu, macOS and Windows."
+      },
+      "howItWorks": {
+        "en": "Ask the agent to set up the renderer, then fetch the sound banks. All 32 banks are about 4 GB to download and 10 GB installed. The lite tier is about 1.7 GB to download and 1.2 GB installed. A project that needs a missing bank stops and names the command that adds it. Say how much work you want. Quick is one write, one check, one render, about 5 to 10 minutes on their busy test machine. Say nothing and it revises once or twice. Ask it to take its time and it keeps going until nothing is worth changing. One piece with ten rounds took 83 minutes, and the machine was busy. A new piece's master targets -14 LUFS. Change a note and usually only that part is synthesized again. A game cue can loop, and the loop can be split into layers that build as play heats up."
+      },
+      "different": {
+        "en": "A prompt-to-song studio hands you audio you cannot edit note by note. Here the notes come first, so a bad bar is a bar you change. It is not a language you embed in an app. It is a production run on your machine, with sampled pianos, orchestra, band and world instruments, plus Surge XT if you leave it on. The standard banks are CC0, public domain, or free for any use, and their README says music made with the standard setup needs no credit. There is still no steel-string acoustic guitar, no choir, and no East Asian instrument beyond the erhu and the dan tranh. Those parts fall back to MuseScore's MS Basic, or to a library you add. VST3 is tested on Windows so far. A plugin you enable with --code runs with your rights and no sandbox. Whether you hold the copyright in music an agent wrote depends on your country's law and on how much of it you shaped."
+      },
+      "similar": [
+        {"name": "Walzer", "url": "https://nimaaksoy.com/radar/walzer"},
+        {"name": "Matchering", "url": "https://nimaaksoy.com/radar/matchering"}
+      ],
+      "share": {
+        "x": {
+          "en": "Not another generator - an agent writes every note, then plays and masters it on free sample banks. No song model. It cannot sing, and it cannot hear.\n\nhttps://nimaaksoy.com/radar/music-skill"
+        },
+        "linkedin": {
+          "en": "owoevan-dev shipped music-skill 0.20.0 on December 29. An agent writes the score, FluidSynth plays the banks, and an optional Surge XT adds 3,008 patches. You get MP3, WAV, FLAC, MIDI, and a stem for each part. Thirty-two banks are about 4 GB to download. Own code is MIT. The Surge and VST3 hosts are GPL-3.0-or-later. No GPU, and no text-to-song model. It does not sing. The agent cannot hear what it wrote. VST3 is tested on Windows so far. A new piece masters to -14 LUFS.\n\nhttps://nimaaksoy.com/radar/music-skill"
+        }
+      }
+    }
+  ]
+}
