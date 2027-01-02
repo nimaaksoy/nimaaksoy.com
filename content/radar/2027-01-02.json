@@ -1,0 +1,42 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "slug": "chimera",
+      "name": "CHIMERA",
+      "url": "https://github.com/jamesondh/chimera-vocal-synth",
+      "image": "https://opengraph.githubassets.com/1/jamesondh/chimera-vocal-synth",
+      "homepage": "https://chimera.audio",
+      "tags": ["music", "vocal", "plugin"],
+      "verdict": "worth-testing",
+      "hasDemo": true,
+      "source": "github",
+      "take": {
+        "en": "A voice you play, built from a simulated throat. No samples, and no neural song model."
+      },
+      "why": {
+        "en": "A generated track often needs a vocal you can retake, note by note, not another finished song. CHIMERA is that instrument. It will not write the piece, and plugin 0.2.4 is still early."
+      },
+      "explanation": {
+        "en": "CHIMERA is the voice instrument in jamesondh/chimera-vocal-synth, from Jameson Hodge. Every sound comes from a simulated airway: lungs, vocal folds or a bird syrinx, a branched vocal tract, lips and a nose. The engine is Rust. The browser runs it as WebAssembly in an AudioWorklet, and the same code is the chimera command. The repo opened November 5, 2026. Plugin 0.2.4 shipped December 24 as CLAP, VST3 and AU on macOS 11 or later, and as CLAP and VST3 on Windows and Linux. Male, female and child bodies blend continuously. The site is chimera.audio. Code is MIT."
+      },
+      "howItWorks": {
+        "en": "Open chimera.audio, type the words, and Sing fits each line to a phrase from the mood you pick. Tempo and Key sit on the Voice screen. The keys sing the same words one syllable at a time, and consonants land before the beat. Lyrics can be English, Turkish, Spanish, Finnish, Polish, Mandarin, Korean, Japanese or Russian. Spanish has neutral Latin American, Rioplatense and Castilian presets. In a DAW, each MIDI note sings the next syllable, and play start puts the cursor back on the first one unless you turn that off. Play mode is the cutaway: drag the tongue, lips and jaw, or send Web MIDI. Speak reads the text. Beatbox is pads and a step sequencer, and each drum is a mouth gesture. On a Mac or Linux, one install script from chimera.audio copies the plugin into your user plug-in folder. Windows is a zip, and that build is not signed."
+      },
+      "different": {
+        "en": "A song model hands you a finished vocal you cannot retake. This is the throat, so a bad note is a note you play again. It is not a sample bank, and it is not a clone of someone's recording. The README says it is not a DAW or a sequencer. The plugin has no language chooser yet, so Latin script is read as English. On Linux the editor opens in your browser. The website also plays a songbird, a seal, an alligator, an elephant, a cat and a sperm whale from the same airway. The plugin leaves that bestiary out. ACE Studio 2.1.9 has crashed about once in 8 fresh starts when its first action opens a saved project that already has CHIMERA in it. A vowel that measures well is still not the singer on your record."
+      },
+      "similar": [
+        {"name": "music-skill", "url": "https://nimaaksoy.com/radar/music-skill"}
+      ],
+      "share": {
+        "x": {
+          "en": "For AI musicians - CHIMERA is a voice you play, built from a simulated throat. No samples, and no song model.\n\nType the words, play the notes, and it sings them. MIT. Plugin 0.2.4 is still early, and it is not a real singer.\n\nhttps://nimaaksoy.com/radar/chimera"
+        },
+        "linkedin": {
+          "en": "For AI musicians - CHIMERA is a voice you play, built from a simulated throat. No samples, and no song model.\n\nJameson Hodge opened the repo on November 5. Plugin 0.2.4 shipped December 24: CLAP, VST3 and AU on a Mac, CLAP and VST3 on Windows and Linux. Type the words and play the notes. English, Turkish, Spanish, Finnish, Polish, Mandarin, Korean, Japanese or Russian. Code is MIT. It will not write the song. Windows is unsigned, and the Linux editor opens in your browser.\n\nhttps://nimaaksoy.com/radar/chimera"
+        }
+      }
+    }
+  ]
+}
